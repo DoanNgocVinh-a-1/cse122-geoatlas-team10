@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="teacher">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vùng &amp; địa danh</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="teacher-region-manage" data-title="Vùng &amp; địa danh">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Vùng &amp; địa danh</h1>
+        <p>Quản lý 8 vùng địa lý và các địa danh hiển thị trên bản đồ.</p>
+      </div>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Chọn đối tượng quản lý">
+      <button class="tab" role="tab" id="tab-regions" aria-selected="true" aria-controls="panel-regions" type="button">Vùng địa lý</button>
+      <button class="tab" role="tab" id="tab-places" aria-selected="false" aria-controls="panel-places" type="button">Địa danh</button>
+    </div>
+
+    <section id="panel-regions" role="tabpanel" aria-labelledby="tab-regions">
+      <div class="card card--flush">
+        <div class="table-toolbar">
+          <input class="input toolbar-search" id="region-search" type="search" placeholder="Tìm theo tên vùng hoặc địa hình" aria-label="Tìm vùng">
+          <select class="select" id="region-status" aria-label="Lọc theo trạng thái">
+            <option value="">Mọi trạng thái</option>
+            <option value="active">Đang hoạt động</option>
+            <option value="archived">Đã lưu trữ</option>
+          </select>
+          <button class="btn btn--primary" type="button" id="add-region">Thêm vùng</button>
+        </div>
+        <div id="region-table"></div>
+        <p class="table-count" id="region-count"></p>
+        <div class="pager" id="region-pager"></div>
+      </div>
+    </section>
+
+    <section id="panel-places" role="tabpanel" aria-labelledby="tab-places" hidden>
+      <div class="card card--flush">
+        <div class="table-toolbar">
+          <input class="input toolbar-search" id="place-search" type="search" placeholder="Tìm theo tên hoặc loại địa danh" aria-label="Tìm địa danh">
+          <select class="select" id="place-region" aria-label="Lọc theo vùng">
+            <option value="">Tất cả vùng</option>
+          </select>
+          <button class="btn btn--primary" type="button" id="add-place">Thêm địa danh</button>
+        </div>
+        <div id="place-table"></div>
+        <p class="table-count" id="place-count"></p>
+        <div class="pager" id="place-pager"></div>
+      </div>
+    </section>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/teacher-region-manage.js"></script>
+</body>
+</html>

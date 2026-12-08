@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="app" data-page="student-dashboard" data-title="Bảng điều khiển học sinh" data-required-role="student">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bảng điều khiển · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="page-head">
+      <div>
+        <h1 id="dash-greeting">Bảng điều khiển</h1>
+        <p id="dash-sub">Tổng quan tiến độ học tập của bạn.</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn btn--primary" href="student-quiz.html">Làm quiz</a>
+        <a class="btn" href="student-map.html">Mở bản đồ</a>
+      </div>
+    </div>
+
+    <div id="dash-error" hidden></div>
+
+    <div id="dash-content" aria-busy="true">
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-top"><span class="kpi-label">Điểm trung bình</span><span class="kpi-icon" data-kpi-icon="award"></span></div>
+          <div class="kpi-value" id="kpi-avg">—</div>
+          <div class="kpi-note" id="kpi-avg-note">Đang tải…</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top"><span class="kpi-label">Quiz đã làm</span><span class="kpi-icon kpi-icon--neutral" data-kpi-icon="quiz"></span></div>
+          <div class="kpi-value" id="kpi-quiz">—</div>
+          <div class="kpi-note">Lượt làm bài đã lưu</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top"><span class="kpi-label">Bài cần nộp</span><span class="kpi-icon kpi-icon--warning" data-kpi-icon="file"></span></div>
+          <div class="kpi-value" id="kpi-due">—</div>
+          <div class="kpi-note">Bài tập còn mở</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top"><span class="kpi-label">Vùng đã khám phá</span><span class="kpi-icon" data-kpi-icon="map"></span></div>
+          <div class="kpi-value" id="kpi-regions">—</div>
+          <div class="kpi-note">Trên 8 vùng địa lý</div>
+        </div>
+      </div>
+
+      <div class="grid-12">
+        <section class="card col-7" aria-labelledby="progress-title">
+          <div class="between mb-3">
+            <div>
+              <h2 class="section-title" id="progress-title">Tiến độ theo vùng</h2>
+              <p class="section-sub">Mở bản đồ và bấm vào vùng để đánh dấu đã xem.</p>
+            </div>
+            <a class="btn btn--sm" href="student-map.html">Xem bản đồ</a>
+          </div>
+          <div id="region-progress"></div>
+        </section>
+
+        <section class="card col-5" aria-labelledby="due-title">
+          <div class="between mb-3">
+            <div><h2 class="section-title" id="due-title">Bài sắp hạn</h2></div>
+            <a class="btn btn--sm" href="student-submission.html">Nộp bài</a>
+          </div>
+          <div id="due-list"></div>
+        </section>
+
+        <section class="card col-12" aria-labelledby="activity-title">
+          <h2 class="section-title" id="activity-title">Hoạt động gần đây</h2>
+          <p class="section-sub">Cập nhật từ lớp học và hệ thống.</p>
+          <div id="activity-list"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="../js/modules/student-dashboard.js"></script>
+</body>
+</html>

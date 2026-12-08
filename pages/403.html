@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="plain" data-page="403" data-title="Không có quyền truy cập">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Không có quyền truy cập · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="error-page">
+      <span class="empty-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M12 8v4M12 16h.01"/></svg></span>
+      <p class="error-code">403</p>
+      <h1>Không có quyền truy cập</h1>
+      <p class="muted" id="forbidden-text">Tài khoản của bạn không đủ quyền để mở trang này.</p>
+      <p class="small muted" id="forbidden-hint"></p>
+      <div class="flex flex-wrap justify-center">
+        <a class="btn btn--primary" href="login.html">Đổi tài khoản</a>
+        <a class="btn" href="index.html">Về trang chủ</a>
+        <a class="btn" id="back-dashboard" href="student-dashboard.html">Về bảng điều khiển</a>
+      </div>
+    </div>
+  </main>
+  <script src="../js/modules/error-403.js"></script>
+</body>
+</html>

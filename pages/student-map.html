@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="app" data-page="student-map" data-title="Bản đồ tương tác" data-required-role="student">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bản đồ tương tác · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/map-svg.js"></script>
+</head>
+<body>
+  <main>
+    <div class="page-head">
+      <div>
+        <h1>Bản đồ tương tác</h1>
+        <p>Chọn vùng hoặc pin để xem chi tiết và bài học liên quan.</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn" href="student-layers.html">Lớp chuyên đề</a>
+        <a class="btn btn--primary" href="student-quiz.html">Làm quiz</a>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-field">
+        <span id="map-search-icon"></span>
+        <input class="input" id="map-search" type="search" placeholder="Tìm địa danh…" aria-label="Tìm địa danh trên bản đồ">
+      </div>
+      <select class="select" id="map-region-filter" aria-label="Lọc theo vùng">
+        <option value="">Tất cả vùng</option>
+      </select>
+      <button class="btn" type="button" id="map-reset">Đặt lại</button>
+      <span class="small muted" id="map-count" aria-live="polite">Đang tải…</span>
+    </div>
+
+    <section class="map-layout" aria-label="Bản đồ tương tác">
+      <div class="map-canvas" id="map-canvas" aria-busy="true">
+        <div class="map-stage" id="map-stage"></div>
+        <div class="map-tooltip" id="map-tooltip" role="status"></div>
+        <div class="map-zoom" role="group" aria-label="Thu phóng bản đồ">
+          <button class="page-btn" type="button" data-zoom="100" aria-pressed="true">100%</button>
+          <button class="page-btn" type="button" data-zoom="150" aria-pressed="false">150%</button>
+          <button class="page-btn" type="button" data-zoom="200" aria-pressed="false">200%</button>
+        </div>
+      </div>
+      <aside class="map-panel panel-sticky" id="map-panel" aria-label="Chi tiết vùng hoặc địa danh">
+        <div class="panel-empty">Chọn một pin hoặc vùng để xem thông tin.</div>
+      </aside>
+    </section>
+
+    <section class="card mt-5" id="related-section" hidden aria-labelledby="related-title">
+      <h2 class="section-title" id="related-title">Bài học liên quan</h2>
+      <div id="related-body" class="mt-3"></div>
+    </section>
+  </main>
+  <script src="../js/modules/student-map.js"></script>
+</body>
+</html>

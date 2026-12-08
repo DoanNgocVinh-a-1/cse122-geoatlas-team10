@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="plain" data-page="login" data-title="Đăng nhập">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="auth-card">
+      <div class="auth-brand">
+        <span class="brand-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 0 0-18Z"/></svg></span>
+        <h1>Chào mừng trở lại</h1>
+        <p>Đăng nhập để tiếp tục học Địa lý.</p>
+      </div>
+
+      <div class="card">
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="login-email">Email</label>
+            <input class="input" id="login-email" name="email" type="email" autocomplete="username" placeholder="ban@geoatlas.vn" required aria-describedby="err-email">
+            <span class="field-error" id="err-email"></span>
+          </div>
+          <div class="field">
+            <label for="login-password">Mật khẩu</label>
+            <div class="input-wrap">
+              <input class="input" id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required aria-describedby="err-password">
+              <button class="icon-btn" id="toggle-password" type="button" aria-label="Hiện mật khẩu" aria-pressed="false"></button>
+            </div>
+            <span class="field-error" id="err-password"></span>
+          </div>
+          <div class="auth-row">
+            <span class="muted">Mật khẩu demo: 123456</span>
+            <a href="forgot-password.html">Quên mật khẩu?</a>
+          </div>
+          <button class="btn btn--primary btn--block" id="btn-login" type="submit" aria-busy="false">Đăng nhập</button>
+        </form>
+
+        <div class="demo-box">
+          <p class="demo-title">Chọn nhanh tài khoản demo</p>
+          <div class="demo-list">
+            <button class="demo-item" type="button" data-demo-email="student@geoatlas.vn">
+              <span><span class="strong">Học sinh</span><br><span class="muted">student@geoatlas.vn</span></span>
+              <span class="small muted">Dùng</span>
+            </button>
+            <button class="demo-item" type="button" data-demo-email="teacher@geoatlas.vn">
+              <span><span class="strong">Giáo viên</span><br><span class="muted">teacher@geoatlas.vn</span></span>
+              <span class="small muted">Dùng</span>
+            </button>
+            <button class="demo-item" type="button" data-demo-email="admin@geoatlas.vn">
+              <span><span class="strong">Quản trị viên</span><br><span class="muted">admin@geoatlas.vn</span></span>
+              <span class="small muted">Dùng</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p class="auth-foot">Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a></p>
+      <p class="auth-foot"><a href="visitor-preview.html">Xem bản đồ không cần đăng nhập</a></p>
+    </div>
+  </main>
+  <script src="../js/modules/auth-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+/* tokens.css — nguồn token duy nhất cho toàn bộ giao diện GeoAtlas */
+:root{
+  --bg:#F7FAF9; --surface:#FFFFFF; --surface-2:#F1F5F4; --border:#E3EAE8;
+  --text:#14201D; --text-muted:#5F6F6A;
+  --primary:#0FA37F; --primary-dark:#0B7F63; --primary-soft:#E7F7F1;
+  --success:#0E8A5F; --warning:#B45309; --warning-soft:#FEF3E2;
+  --danger:#D92D20; --danger-soft:#FDECEC;
+  --info:#1D6FE0; --violet:#6B46C1;
+  --radius-sm:8px; --radius:12px; --radius-pill:999px;
+  --shadow:0 1px 2px rgba(20,32,29,.05);
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px;
+  --sidebar-w:236px; --topbar-h:60px; --content-max:1200px;
+  --fs-xs:13px; --fs-sm:14px; --fs-md:15px; --fs-lg:20px; --fs-xl:26px; --fs-2xl:34px;
+  --ease:cubic-bezier(.2,.7,.3,1);
+  --map-sea:#CFE4ED; --map-sea-deep:#B7D7E3; --map-land:#F2EDDD;
+  --map-neighbor:#E7E0CC; --map-neighbor-line:#BDB49B;
+  --map-coast:#5E7568; --map-border:#F7F5EC; --map-graticule:#8FB4C2;
+  --map-label:#2E443C; --map-label-halo:#FFFFFF;
+  --map-r1:#7DB87E; --map-r2:#B3C68C; --map-r3:#DFAE55;
+  --map-r4:#E5A45F; --map-r5:#9CBB7C; --map-r6:#D2A44F; --map-r7:#7FBE97;
+  --map-pin:#0B7F63; --map-pin-ring:#FFFFFF;
+  --map-river:#5E9DBB; --map-relief:#879874;
+  --map-panel:#FFFFFF; --map-panel-line:#D8D2BF;
+}
+[data-theme="dark"]{ --bg:#0F1715; --surface:#16211E; --surface-2:#1D2A26;
+  --border:#2A3A35; --text:#E8F1EE; --text-muted:#9DB0AA;
+  --primary:#2EC4A0; --primary-soft:#12332B; --shadow:none;
+  --map-sea:#132A33; --map-sea-deep:#18343F; --map-land:#2A342B;
+  --map-neighbor:#252B23; --map-neighbor-line:#434B3C;
+  --map-coast:#93AC9B; --map-border:#3B4C42; --map-graticule:#31505C;
+  --map-label:#DCEAE4; --map-label-halo:#15211D;
+  --map-r1:#3F6B4A; --map-r2:#5A6B43; --map-r3:#7A6540;
+  --map-r4:#7E5C37; --map-r5:#4F6B3E; --map-r6:#6F6438; --map-r7:#3E6E54;
+  --map-pin:#3DD6AC; --map-pin-ring:#16211E;
+  --map-river:#3B7E9C; --map-relief:#6E7F63;
+  --map-panel:#1B2A25; --map-panel-line:#39483F; }

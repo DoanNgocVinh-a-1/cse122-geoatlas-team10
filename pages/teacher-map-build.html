@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="teacher">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dựng bản đồ</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="teacher-map-build" data-title="Dựng bản đồ">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Dựng bản đồ</h1>
+        <p>Đặt pin địa danh và gán lớp chuyên đề cho từng vùng.</p>
+      </div>
+    </header>
+
+    <div class="grid-12">
+      <section class="card card--flush col-7" aria-labelledby="canvas-title">
+        <div class="card-head">
+          <div>
+            <h2 id="canvas-title">Canvas bản đồ</h2>
+            <p class="small muted">Chạm vào vùng để gán lớp, chạm nền để đặt pin mới.</p>
+          </div>
+          <select class="select" id="preview-layer" aria-label="Lớp xem trước">
+            <option value="">Không tô màu</option>
+          </select>
+        </div>
+        <div class="map-canvas pin-editor" id="build-map">
+          <div class="skeleton"><div class="skeleton-line" style="height:280px"></div></div>
+        </div>
+        <div class="card-footer small muted" id="map-legend">Chọn một lớp để xem phân bố giá trị trên bản đồ.</div>
+      </section>
+
+      <section class="card col-5" id="builder-panel" aria-live="polite"></section>
+    </div>
+
+    <section class="card card--flush mt-5" aria-labelledby="places-title">
+      <div class="card-head">
+        <div>
+          <h2 id="places-title">Danh sách địa danh</h2>
+          <p class="small muted">Chọn một dòng để chỉnh sửa pin trên bản đồ.</p>
+        </div>
+      </div>
+      <div class="table-toolbar">
+        <input class="input toolbar-search" id="build-search" type="search" placeholder="Tìm theo tên, loại hoặc mô tả" aria-label="Tìm địa danh">
+        <select class="select" id="build-region-filter" aria-label="Lọc theo vùng">
+          <option value="">Tất cả vùng</option>
+        </select>
+      </div>
+      <div id="place-table"></div>
+      <p class="table-count" id="place-count"></p>
+      <div class="pager" id="place-pager"></div>
+    </section>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/map-svg.js"></script>
+  <script src="../js/modules/teacher-map-build.js"></script>
+</body>
+</html>

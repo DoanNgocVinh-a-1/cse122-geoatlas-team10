@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="public" data-page="index" data-title="Học Địa lý qua bản đồ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoAtlas · Học Địa lý qua bản đồ</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/map-svg.js"></script>
+</head>
+<body>
+  <main>
+    <div class="landing-wrap">
+      <section class="hero">
+        <div>
+          <span class="hero-eyebrow">Nền tảng Địa lý THPT</span>
+          <h1>Học Địa lý qua bản đồ tương tác</h1>
+          <p class="hero-lead">Giáo viên dựng vùng đất và bài học, học sinh khám phá bản đồ, làm quiz và theo dõi tiến độ của mình.</p>
+          <div class="hero-cta">
+            <a class="btn btn--primary" href="visitor-preview.html">Khám phá bản đồ</a>
+            <a class="btn" href="login.html">Đăng nhập</a>
+          </div>
+          <div class="hero-stats" id="hero-stats" aria-busy="true">
+            <div>
+              <div class="stat-value" id="stat-regions">—</div>
+              <div class="stat-label">Vùng địa lý</div>
+            </div>
+            <div>
+              <div class="stat-value" id="stat-places">—</div>
+              <div class="stat-label">Địa danh gợi ý</div>
+            </div>
+            <div>
+              <div class="stat-value" id="stat-layers">—</div>
+              <div class="stat-label">Lớp bản đồ</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-map" id="hero-map" aria-busy="true"></div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="featured-title">Ba vùng nổi bật</h2>
+            <p class="section-sub">Đại diện cho miền núi, cao nguyên và đồng bằng.</p>
+          </div>
+          <a class="btn btn--sm" href="visitor-preview.html">Xem trên bản đồ</a>
+        </div>
+        <div class="grid grid--3" id="featured-regions" aria-busy="true"></div>
+      </section>
+
+      <section class="section cta-band">
+        <div>
+          <h2>Sẵn sàng bắt đầu?</h2>
+          <p>Tạo tài khoản học sinh hoặc giáo viên để lưu tiến độ và giao bài.</p>
+        </div>
+        <div class="flex flex-wrap">
+          <a class="btn btn--primary" href="register.html">Tạo tài khoản</a>
+          <a class="btn" href="login.html">Đăng nhập</a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>GeoAtlas · Đồ án CSE122, năm học 2025–2026</span>
+        <span class="flex"><a href="index.html">Trang chủ</a><a href="visitor-preview.html">Bản đồ</a><a href="login.html">Đăng nhập</a></span>
+      </footer>
+    </div>
+  </main>
+  <script src="../js/modules/index.js"></script>
+</body>
+</html>

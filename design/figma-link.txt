@@ -1,0 +1,14 @@
+GeoAtlas - Liên kết thiết kế
+============================
+
+Dán link Figma hoặc Canva của nhóm vào dòng dưới đây, sau khi đã bật quyền
+xem cho người có link (Anyone with the link / Người có liên kết).
+
+Link thiết kế: <DÁN_LINK_FIGMA_HOẶC_CANVA_VÀO_ĐÂY>
+
+Lưu ý:
+- Mở quyền xem công khai, không để chế độ riêng tư, nếu không giảng viên không mở được.
+- Nếu nhóm chưa kịp dựng Figma/Canva, minh chứng thay thế được chấp nhận là
+  liên kết docs/screen-list.md trên GitHub (xem yêu cầu mốc 1).
+- Nội dung thiết kế tối thiểu nên có: trang chủ, đăng nhập/đăng ký, dashboard học sinh,
+  bản đồ tương tác, quiz, dashboard giáo viên, quản lý tài khoản.

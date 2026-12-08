@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="any">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thông báo</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="notifications" data-title="Thông báo">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Thông báo</h1>
+        <p id="notify-summary">Cập nhật bài tập, điểm số và thông tin từ nhà trường.</p>
+      </div>
+      <button class="btn btn--secondary" type="button" id="mark-all">Đánh dấu tất cả đã đọc</button>
+    </header>
+
+    <section class="card card--flush" aria-labelledby="notifications-title">
+      <div class="card-head">
+        <div>
+          <h2 id="notifications-title">Hộp thông báo</h2>
+          <p class="small muted">Tìm kiếm, lọc trạng thái và sắp xếp theo thời gian.</p>
+        </div>
+      </div>
+      <div class="table-toolbar">
+        <input class="input toolbar-search" id="notify-search" type="search" placeholder="Tìm theo tiêu đề hoặc nội dung" aria-label="Tìm thông báo">
+        <select class="select" id="notify-filter" aria-label="Lọc theo trạng thái đọc">
+          <option value="">Tất cả thông báo</option>
+          <option value="unread">Chưa đọc</option>
+          <option value="read">Đã đọc</option>
+        </select>
+        <select class="select" id="notify-sort" aria-label="Sắp xếp thông báo">
+          <option value="desc">Mới nhất trước</option>
+          <option value="asc">Cũ nhất trước</option>
+        </select>
+      </div>
+      <div id="notification-list" aria-live="polite">
+        <div class="skeleton" style="padding: var(--sp-5)">
+          <div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line"></div>
+        </div>
+      </div>
+      <p class="table-count" id="notification-count"></p>
+      <div class="pager" id="notification-pager"></div>
+    </section>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/notifications.js"></script>
+</body>
+</html>

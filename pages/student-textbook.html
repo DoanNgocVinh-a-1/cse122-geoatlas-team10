@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="app" data-page="student-textbook" data-title="Giáo trình Địa lý" data-required-role="student">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giáo trình Địa lý · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="page-head">
+      <div>
+        <h1>Giáo trình Địa lý</h1>
+        <p>Tổng hợp kiến thức bảy vùng kinh tế – xã hội và biển đảo; mỗi bài là một trang đọc riêng, chọn bài ở mục lục.</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn" href="student-layers.html">Lớp chuyên đề</a>
+        <a class="btn btn--primary" href="student-quiz.html">Làm quiz</a>
+      </div>
+    </div>
+
+    <div class="textbook-layout">
+      <aside class="panel-sticky">
+        <section class="card" aria-labelledby="toc-title">
+          <h2 class="section-title" id="toc-title">Mục lục</h2>
+          <p class="section-sub" id="toc-count">Đang tải…</p>
+          <nav class="toc-list" id="toc" aria-label="Mục lục giáo trình"></nav>
+        </section>
+
+        <section class="card mt-4" aria-labelledby="reading-tip-title">
+          <h2 class="section-title" id="reading-tip-title">Cách đọc hiệu quả</h2>
+          <ul class="reading-tip">
+            <li>Đọc phần tóm tắt trước, sau đó đọc kỹ từng đoạn.</li>
+            <li>Mở bản đồ của vùng để đối chiếu địa hình, dân cư và kinh tế.</li>
+            <li>Kết thúc mỗi chương bằng vài câu quiz để ghi nhớ.</li>
+          </ul>
+        </section>
+      </aside>
+
+      <div id="textbook-body" aria-busy="true"></div>
+    </div>
+  </main>
+  <script src="../js/modules/student-textbook.js"></script>
+</body>
+</html>

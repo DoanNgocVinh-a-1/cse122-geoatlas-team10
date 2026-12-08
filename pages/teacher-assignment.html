@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="teacher">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giao &amp; chấm bài</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="teacher-assignment" data-title="Giao &amp; chấm bài">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Giao &amp; chấm bài</h1>
+        <p>Giao bài cho lớp, theo dõi bài nộp và chấm điểm kèm nhận xét.</p>
+      </div>
+      <button class="btn btn--primary" type="button" id="new-assignment">Giao bài mới</button>
+    </header>
+
+    <section class="card card--flush" aria-labelledby="assignments-title">
+      <div class="card-head">
+        <div>
+          <h2 id="assignments-title">Bài đã giao</h2>
+          <p class="small muted">Chọn “Bài nộp” để lọc danh sách bên dưới.</p>
+        </div>
+      </div>
+      <div class="table-toolbar">
+        <input class="input toolbar-search" id="asg-search" type="search" placeholder="Tìm theo tiêu đề bài tập" aria-label="Tìm bài tập">
+        <select class="select" id="asg-class" aria-label="Lọc theo lớp">
+          <option value="">Tất cả lớp</option>
+          <option value="12A1">Lớp 12A1</option>
+          <option value="12A2">Lớp 12A2</option>
+        </select>
+        <select class="select" id="asg-status" aria-label="Lọc theo trạng thái">
+          <option value="">Mọi trạng thái</option>
+          <option value="open">Đang mở</option>
+          <option value="closed">Đã đóng</option>
+        </select>
+      </div>
+      <div id="assignment-table"></div>
+      <p class="table-count" id="assignment-count"></p>
+      <div class="pager" id="assignment-pager"></div>
+    </section>
+
+    <section class="card card--flush mt-5" aria-labelledby="submissions-title">
+      <div class="card-head">
+        <div>
+          <h2 id="submissions-title">Bài nộp</h2>
+          <p class="small muted">Chấm điểm và gửi nhận xét cho từng bài.</p>
+        </div>
+      </div>
+      <div class="table-toolbar">
+        <input class="input toolbar-search" id="sub-search" type="search" placeholder="Tìm theo nội dung bài nộp" aria-label="Tìm bài nộp">
+        <select class="select" id="sub-assignment" aria-label="Lọc theo bài tập">
+          <option value="">Tất cả bài tập</option>
+        </select>
+        <select class="select" id="sub-status" aria-label="Lọc theo trạng thái">
+          <option value="">Mọi trạng thái</option>
+          <option value="submitted">Chờ chấm</option>
+          <option value="late">Nộp muộn</option>
+          <option value="graded">Đã chấm</option>
+        </select>
+      </div>
+      <div id="submission-table"></div>
+      <p class="table-count" id="submission-count"></p>
+      <div class="pager" id="submission-pager"></div>
+    </section>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/teacher-assignment.js"></script>
+</body>
+</html>

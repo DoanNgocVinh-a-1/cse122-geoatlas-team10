@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="app" data-page="student-layers" data-title="Lớp chuyên đề bản đồ" data-required-role="student">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lớp chuyên đề bản đồ · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/map-svg.js"></script>
+</head>
+<body>
+  <main>
+    <div class="page-head">
+      <div>
+        <h1>Lớp chuyên đề bản đồ</h1>
+        <p>Bật tắt bốn lớp chuyên đề để so sánh các vùng địa lý.</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn" href="student-map.html">Bản đồ</a>
+        <a class="btn btn--primary" href="student-quiz.html">Làm quiz</a>
+      </div>
+    </div>
+
+    <div class="map-layout">
+      <div>
+        <div class="map-canvas" id="layer-map" aria-busy="true"></div>
+        <div class="card mt-4" id="summary-card">
+          <h2 class="section-title">Nhận xét quan hệ</h2>
+          <p class="section-sub">Câu tóm tắt thay đổi theo tổ hợp lớp đang bật.</p>
+          <div class="insight-box" id="layer-summary">Đang tải…</div>
+        </div>
+      </div>
+
+      <aside class="panel-sticky">
+        <section class="card" aria-labelledby="layer-switch-title">
+          <h2 class="section-title" id="layer-switch-title">Bốn lớp chuyên đề</h2>
+          <p class="section-sub">Lớp bật trước tô màu đặc; lớp bật sau dùng họa tiết riêng cho từng bậc giá trị (lưới chéo, sọc, chấm).</p>
+          <div class="switch-list" id="layer-switches"></div>
+        </section>
+
+        <section class="card mt-4" aria-labelledby="legend-title">
+          <h2 class="section-title" id="legend-title">Chú giải</h2>
+          <p class="section-sub">Số liệu tổng hợp, làm tròn để minh hoạ; nguồn ghi dưới từng lớp.</p>
+          <div class="map-legend" id="layer-legend"><p class="small muted">Đang tải…</p></div>
+        </section>
+
+        <section class="card mt-4" id="layer-detail" hidden aria-label="Chi tiết vùng đang chọn"></section>
+      </aside>
+    </div>
+  </main>
+  <script src="../js/modules/student-layers.js"></script>
+</body>
+</html>

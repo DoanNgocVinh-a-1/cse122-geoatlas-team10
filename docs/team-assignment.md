@@ -1,0 +1,52 @@
+# Phân công công việc — GeoAtlas
+
+> Thay `SV1`, `SV2`, `SV3` bằng họ tên thật của thành viên trước khi nộp.
+
+## 1. Thành viên và vai trò
+
+| Mã | Họ tên | Vai trò nhóm | Phụ trách chính | Nhánh Git |
+| --- | --- | --- | --- | --- |
+| SV1 | _Họ tên_ | Thành viên | Trang Khách + Học sinh, bảng kê màn hình | `feature/sv1-khach-hocsinh` |
+| SV2 | _Họ tên_ | Thành viên | Trang Giáo viên (dựng nội dung, giao/chấm bài) | `feature/sv2-giaovien` |
+| SV3 | _Họ tên_ | Nhóm trưởng, chủ repo | Trang Quản trị + dùng chung + trang lỗi, hợp nhất `dev`, tài liệu | `feature/sv3-admin-shared` |
+
+## 2. Phân công theo màn hình
+
+Xem cột "Người phụ trách" trong [`docs/screen-list.md`](screen-list.md).
+
+- **SV1 (11 màn hình):** trang chủ, preview, đăng ký, đăng nhập, quên mật khẩu, dashboard HS, bản đồ, lớp chồng, giáo trình, quiz, nộp bài.
+- **SV2 (5 màn hình):** dashboard GV, quản lý vùng/địa danh, dựng bản đồ/lớp, soạn bài học, giao và chấm bài.
+- **SV3 (8 màn hình):** dashboard Admin, quản lý tài khoản, cấu hình, hồ sơ, thông báo, cài đặt, 403, 404.
+
+## 3. Luồng end-to-end mỗi thành viên tự hoàn thành
+
+Mỗi người phải làm chủ và giảng giải được một luồng từ đầu đến cuối:
+
+- **SV1:** Khách xem bản đồ mẫu → đăng ký → đăng nhập học sinh → học bài → làm quiz → nộp bài → xem điểm.
+- **SV2:** Giáo viên đăng nhập → tạo vùng/địa danh → dựng bản đồ và lớp chồng → soạn và xuất bản bài học → giao bài → chấm và phản hồi.
+- **SV3:** Quản trị đăng nhập → tạo/khóa tài khoản, gán vai trò → cấu hình hệ thống → xem báo cáo hoạt động; kiểm tra trang dùng chung và trang lỗi.
+
+## 4. Quy ước Git/GitHub
+
+- Nhánh `main`: bản ổn định để nộp. Nhánh `dev`: tích hợp thường xuyên.
+- Mỗi thành viên làm trên nhánh `feature/...` riêng, mở Pull Request vào `dev`, được ít nhất một bạn review rồi mới merge.
+- Không push trực tiếp lên `main`; chỉ merge từ `dev` khi đã kiểm tra.
+- Mẫu commit: `feat: thêm bộ lọc địa danh`, `fix: sửa lỗi validate đăng ký`, `docs: cập nhật bảng kê màn hình`.
+- Chỉ commit thư mục dự án; không commit file tạm của hệ điều hành.
+
+## 5. Định nghĩa hoàn thành (DoD) mỗi màn hình
+
+- HTML ngữ nghĩa, CSS responsive, tương tác JavaScript.
+- Kiểm tra hợp lệ biểu mẫu, có trạng thái rỗng/đang tải/lỗi khi phù hợp.
+- Dùng dữ liệu mock API, không dữ liệu gõ tay trong HTML.
+- Đã review và merge vào `dev`; đã thử trên màn hình hẹp.
+- Cập nhật README/bảng kê nếu có thay đổi.
+
+## 6. Lịch mốc
+
+| Mốc | Nội dung | Thời hạn | Người chịu trách nhiệm |
+| --- | --- | --- | --- |
+| Mốc 1 | Chốt đề tài, phân tích nghiệp vụ, bảng kê màn hình, thiết kế, khung repo | 06/12/2026 | Cả nhóm, SV3 tổng hợp |
+| Mốc 2 | Hoàn thiện giao diện và tương tác theo vai trò | _cập nhật_ | SV1, SV2, SV3 |
+| Mốc 3 | Dữ liệu, trạng thái, responsive, kiểm thử | _cập nhật_ | Cả nhóm |
+| Mốc 4 | Báo cáo, video OBS, bảo vệ | _cập nhật_ | Cả nhóm |

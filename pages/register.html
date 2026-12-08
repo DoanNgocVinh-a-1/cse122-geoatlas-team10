@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="plain" data-page="register" data-title="Đăng ký">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="auth-card auth-card--wide">
+      <div class="auth-brand">
+        <span class="brand-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 0 0-18Z"/></svg></span>
+        <h1>Tạo tài khoản</h1>
+        <p>Bắt đầu hành trình khám phá Địa lý.</p>
+      </div>
+
+      <div class="card">
+        <form id="register-form" novalidate>
+          <div class="field">
+            <label for="reg-name">Họ và tên</label>
+            <input class="input" id="reg-name" name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn An" required>
+            <span class="field-error"></span>
+          </div>
+          <div class="field">
+            <label for="reg-email">Email</label>
+            <input class="input" id="reg-email" name="email" type="email" autocomplete="email" placeholder="ban@geoatlas.vn" required>
+            <span class="field-error"></span>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="reg-password">Mật khẩu</label>
+              <input class="input" id="reg-password" name="password" type="password" autocomplete="new-password" placeholder="Ít nhất 6 ký tự" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-role">Vai trò</label>
+              <select class="select" id="reg-role" name="role">
+                <option value="student">Học sinh</option>
+                <option value="teacher">Giáo viên</option>
+              </select>
+            </div>
+          </div>
+          <div class="field" id="klass-field">
+            <label for="reg-klass">Lớp</label>
+            <select class="select" id="reg-klass" name="klass">
+              <option value="">Chọn lớp</option>
+              <option value="12A1">12A1</option>
+              <option value="12A2">12A2</option>
+              <option value="11B1">11B1</option>
+              <option value="11B2">11B2</option>
+            </select>
+            <span class="field-error"></span>
+          </div>
+          <div class="field">
+            <label class="check-row" for="reg-terms">
+              <input type="checkbox" id="reg-terms">
+              <span>Tôi đồng ý với <button class="btn-inline" type="button" id="terms-btn">điều khoản sử dụng</button> của GeoAtlas.</span>
+            </label>
+            <span class="field-error" id="err-terms"></span>
+          </div>
+          <button class="btn btn--primary btn--block" id="btn-register" type="submit">Tạo tài khoản</button>
+        </form>
+      </div>
+
+      <p class="auth-foot">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+    </div>
+  </main>
+  <script src="../js/modules/register.js"></script>
+</body>
+</html>

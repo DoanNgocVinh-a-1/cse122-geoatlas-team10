@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="admin">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản lý tài khoản</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="admin-user-management" data-title="Quản lý tài khoản">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Quản lý tài khoản</h1>
+        <p>Thêm tài khoản, phân quyền, vô hiệu hóa và lưu trữ người dùng.</p>
+      </div>
+      <div class="page-actions">
+        <button class="btn btn--secondary btn--sm" type="button" data-demo="empty">Trống</button>
+        <button class="btn btn--secondary btn--sm" type="button" data-demo="error">Lỗi</button>
+        <button class="btn btn--secondary btn--sm" type="button" data-demo="sample">Dữ liệu mẫu</button>
+        <button class="btn btn--primary" type="button" id="add-user">Thêm tài khoản</button>
+      </div>
+    </header>
+
+    <section class="card card--flush" aria-labelledby="users-title">
+      <div class="card-head">
+        <div>
+          <h2 id="users-title">Danh sách tài khoản</h2>
+          <p class="small muted">Tìm kiếm theo tên hoặc email, lọc vai trò và trạng thái.</p>
+        </div>
+      </div>
+      <div class="table-toolbar">
+        <input class="input toolbar-search" id="user-search" type="search" placeholder="Tìm theo tên hoặc email" aria-label="Tìm tài khoản">
+        <select class="select" id="user-role" aria-label="Lọc theo vai trò">
+          <option value="">Mọi vai trò</option>
+          <option value="admin">Quản trị viên</option>
+          <option value="teacher">Giáo viên</option>
+          <option value="student">Học sinh</option>
+        </select>
+        <select class="select" id="user-status" aria-label="Lọc theo trạng thái">
+          <option value="">Mọi trạng thái</option>
+          <option value="active">Đang hoạt động</option>
+          <option value="inactive">Vô hiệu hóa</option>
+          <option value="archived">Đã lưu trữ</option>
+        </select>
+        <select class="select" id="user-class" aria-label="Lọc theo lớp">
+          <option value="">Mọi lớp</option>
+          <option value="12A1">Lớp 12A1</option>
+          <option value="12A2">Lớp 12A2</option>
+        </select>
+      </div>
+      <div class="table-toolbar">
+        <span class="small muted" id="bulk-count" aria-live="polite">Chưa chọn tài khoản nào</span>
+        <div class="flex grow justify-end">
+          <select class="select" id="bulk-action" aria-label="Thao tác hàng loạt">
+            <option value="">Thao tác hàng loạt</option>
+            <option value="deactivate">Vô hiệu hóa</option>
+            <option value="activate">Kích hoạt</option>
+            <option value="archive">Lưu trữ</option>
+          </select>
+          <button class="btn btn--secondary btn--sm" type="button" id="bulk-apply" disabled>Áp dụng</button>
+        </div>
+      </div>
+      <div id="user-table"></div>
+      <p class="table-count" id="user-count"></p>
+      <div class="pager" id="user-pager"></div>
+    </section>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/admin-user-management.js"></script>
+</body>
+</html>

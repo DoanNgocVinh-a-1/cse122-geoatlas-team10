@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi" data-layout="public" data-page="visitor-preview" data-title="Xem trước bản đồ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xem trước bản đồ · GeoAtlas</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/map-svg.js"></script>
+</head>
+<body>
+  <main>
+    <div class="landing-wrap">
+      <div class="preview-banner">
+        <span id="preview-banner-icon"></span>
+        <span>Bạn đang xem bản đồ chỉ đọc. Đăng nhập để mở đầy đủ lớp bản đồ và bài học.</span>
+        <a class="btn btn--secondary btn--sm" href="login.html">Đăng nhập</a>
+      </div>
+
+      <div class="page-head">
+        <div>
+          <h1>Xem trước bản đồ</h1>
+          <p>Bấm vào vùng hoặc pin để xem thông tin địa lý cơ bản.</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn" href="index.html">Trang chủ</a>
+          <a class="btn btn--primary" href="register.html">Tạo tài khoản</a>
+        </div>
+      </div>
+
+      <section class="map-layout" aria-label="Bản đồ xem trước">
+        <div class="map-canvas" id="preview-map" aria-busy="true"></div>
+        <aside class="map-panel panel-sticky" aria-label="Thông tin địa danh">
+          <div id="preview-panel">
+            <div class="panel-empty">Chọn một pin hoặc vùng trên bản đồ.</div>
+          </div>
+          <div class="card">
+            <h3>Ba pin gợi ý</h3>
+            <p class="small muted mt-2">Sa Pa, Vịnh Hạ Long và Đà Lạt.</p>
+            <hr>
+            <p class="readonly-note"><span id="readonly-icon"></span> Bản đồ chỉ đọc · 7 vùng địa lý</p>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+  <script src="../js/modules/visitor-preview.js"></script>
+</body>
+</html>

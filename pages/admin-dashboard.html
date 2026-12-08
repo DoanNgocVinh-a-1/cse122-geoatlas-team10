@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="admin">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bảng điều khiển quản trị</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="admin-dashboard" data-title="Bảng điều khiển">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Bảng điều khiển quản trị</h1>
+        <p>Tổng quan tài khoản, bài nộp và hoạt động của hệ thống GeoAtlas.</p>
+      </div>
+      <div class="page-actions" role="group" aria-label="Minh hoạ trạng thái dữ liệu">
+        <button class="btn btn--secondary btn--sm" type="button" data-demo="empty">Trống</button>
+        <button class="btn btn--secondary btn--sm" type="button" data-demo="error">Lỗi</button>
+        <button class="btn btn--secondary btn--sm" type="button" data-demo="sample">Dữ liệu mẫu</button>
+      </div>
+    </header>
+
+    <div id="demo-state" hidden></div>
+    <div id="dash-error" hidden></div>
+
+    <section class="kpi-grid" id="stats" aria-label="Chỉ số tổng quan">
+      <div class="kpi"><div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line" style="width:50%;height:24px"></div></div></div>
+      <div class="kpi"><div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line" style="width:50%;height:24px"></div></div></div>
+      <div class="kpi"><div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line" style="width:50%;height:24px"></div></div></div>
+      <div class="kpi"><div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line" style="width:50%;height:24px"></div></div></div>
+    </section>
+
+    <div class="grid-12" id="dash-body">
+      <div class="col-8">
+        <section class="card" aria-labelledby="new-users-title">
+          <div class="between mb-3">
+            <div>
+              <h2 id="new-users-title" class="section-title">Người dùng mới</h2>
+              <p class="small muted">Tài khoản được tạo gần đây nhất.</p>
+            </div>
+            <a class="btn btn--secondary btn--sm" href="admin-user-management.html">Quản lý tài khoản</a>
+          </div>
+          <div id="new-users" aria-live="polite">
+            <div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line"></div></div>
+          </div>
+        </section>
+
+        <section class="card mt-5" aria-labelledby="admin-map-title">
+          <div class="between mb-3">
+            <div>
+              <h2 id="admin-map-title" class="section-title">Bản đồ 8 vùng</h2>
+              <p class="small muted">Bảy vùng đất liền và vùng biển, hải đảo.</p>
+            </div>
+            <span class="badge badge--success" id="region-count">Đang tải…</span>
+          </div>
+          <div class="map-canvas map-canvas--compact" id="admin-map">
+            <div class="skeleton"><div class="skeleton-line" style="height:260px"></div></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-4">
+        <section class="card" aria-labelledby="recent-submissions-title">
+          <div class="between mb-3">
+            <h2 id="recent-submissions-title" class="section-title">Bài nộp gần đây</h2>
+            <span class="small muted" id="submission-count"></span>
+          </div>
+          <div id="recent-submissions" aria-live="polite">
+            <div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line"></div></div>
+          </div>
+        </section>
+
+        <section class="card mt-5" aria-labelledby="activity-title">
+          <h2 id="activity-title" class="section-title">Hoạt động hệ thống</h2>
+          <p class="small muted mb-3">Nhật ký thao tác của giáo viên và học sinh.</p>
+          <div id="activity-feed" aria-live="polite">
+            <div class="skeleton"><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line"></div></div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/map-svg.js"></script>
+  <script src="../js/modules/admin-dashboard.js"></script>
+</body>
+</html>

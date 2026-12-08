@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi" data-role="" data-required-role="any">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cài đặt</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-layout="app" data-page="settings" data-title="Cài đặt">
+  <main id="main" class="page">
+    <header class="page-head">
+      <div>
+        <h1>Cài đặt</h1>
+        <p>Tuỳ chỉnh giao diện, thông báo và mật khẩu đăng nhập.</p>
+      </div>
+      <a class="btn btn--secondary" href="profile.html">Xem hồ sơ</a>
+    </header>
+
+    <div class="grid-12">
+      <div class="col-7">
+        <section class="card" aria-labelledby="appearance-title">
+          <div class="card-head">
+            <div>
+              <h2 id="appearance-title">Giao diện</h2>
+              <p class="small muted">Chế độ tối giúp dịu mắt khi học buổi tối.</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <form id="theme-form">
+              <fieldset class="field field--full">
+                <legend class="label">Chế độ hiển thị</legend>
+                <div class="radio-row mt-2">
+                  <label class="radio"><input type="radio" name="theme" value="light"> Sáng</label>
+                  <label class="radio"><input type="radio" name="theme" value="dark"> Tối</label>
+                </div>
+              </fieldset>
+              <div class="between">
+                <p class="small muted">Lựa chọn được lưu trên trình duyệt này.</p>
+                <button class="btn btn--primary" type="submit">Lưu giao diện</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section class="card mt-5" aria-labelledby="notify-title">
+          <div class="card-head">
+            <div>
+              <h2 id="notify-title">Thông báo</h2>
+              <p class="small muted">Chọn những cập nhật bạn muốn nhận trong ứng dụng.</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <form id="notify-form">
+              <div class="switch-list">
+                <label class="switch-row">
+                  <span><span class="cell-main">Bài tập mới</span><span class="cell-sub">Khi giáo viên giao bài cho lớp của bạn.</span></span>
+                  <span class="switch"><input type="checkbox" id="pref-assignments"><span class="switch-track"></span></span>
+                </label>
+                <label class="switch-row">
+                  <span><span class="cell-main">Điểm và nhận xét</span><span class="cell-sub">Khi bài nộp được chấm điểm.</span></span>
+                  <span class="switch"><input type="checkbox" id="pref-grades"><span class="switch-track"></span></span>
+                </label>
+                <label class="switch-row">
+                  <span><span class="cell-main">Thông báo hệ thống</span><span class="cell-sub">Bảo trì, cập nhật và thay đổi cấu hình.</span></span>
+                  <span class="switch"><input type="checkbox" id="pref-system"><span class="switch-track"></span></span>
+                </label>
+              </div>
+              <div class="between mt-4">
+                <p class="small muted">Thông báo quan trọng về tài khoản luôn được gửi.</p>
+                <button class="btn btn--primary" type="submit">Lưu thông báo</button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-5">
+        <section class="card" aria-labelledby="security-title">
+          <div class="card-head">
+            <div>
+              <h2 id="security-title">Đổi mật khẩu</h2>
+              <p class="small muted">Mật khẩu mặc định ban đầu là 123456.</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <form id="password-form" novalidate>
+              <div class="field"><label for="pw-current">Mật khẩu hiện tại</label><input class="input" id="pw-current" type="password" autocomplete="current-password"></div>
+              <div class="field"><label for="pw-new">Mật khẩu mới</label><input class="input" id="pw-new" type="password" autocomplete="new-password"></div>
+              <div class="field"><label for="pw-confirm">Nhập lại mật khẩu mới</label><input class="input" id="pw-confirm" type="password" autocomplete="new-password"></div>
+              <button class="btn btn--primary" type="submit" id="pw-submit">Cập nhật mật khẩu</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="card mt-5" aria-labelledby="security-note-title">
+          <h2 id="security-note-title" class="section-title">Ghi chú bảo mật</h2>
+          <ul class="prose small">
+            <li>Không chia sẻ mật khẩu cho người khác.</li>
+            <li>Nên dùng mật khẩu dài từ 8 ký tự, có chữ và số.</li>
+            <li>Đăng xuất khỏi máy dùng chung sau khi học xong.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <noscript><p class="alert alert--warning mt-5">Trang cần JavaScript để hoạt động.</p></noscript>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/settings.js"></script>
+</body>
+</html>
