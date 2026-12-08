@@ -18,6 +18,12 @@
       return regions.filter(function (r) { return r.id === id; })[0];
     }
 
+    function densityText(region) {
+      if (!region || !region.area) return '—';
+      if (region.id === 'r8') return '— (vùng biển, đảo)';
+      return Geo.num(Math.round(region.pop / region.area)) + ' người/km²';
+    }
+
     function showEmpty(message) {
       panel.innerHTML = '<div class="panel-empty">' + Geo.esc(message) + '</div>';
     }
@@ -44,10 +50,16 @@
         '<dl class="detail-list mt-3">' +
         '<div><dt>Diện tích</dt><dd>' + Geo.num(region.area) + ' km²</dd></div>' +
         '<div><dt>Dân số</dt><dd>' + Geo.num(region.pop) + ' người</dd></div>' +
+        '<div><dt>Mật độ dân số</dt><dd>' + densityText(region) + '</dd></div>' +
         '<div><dt>Địa hình</dt><dd>' + Geo.esc(region.terrain) + '</dd></div>' +
         '<div><dt>Khí hậu</dt><dd>' + Geo.esc(region.climate) + '</dd></div>' +
         '<div><dt>Kinh tế</dt><dd>' + Geo.esc(region.economy) + '</dd></div>' +
+        (region.grdp ? '<div><dt>GRDP bình quân</dt><dd>' + Geo.num(region.grdp) + ' triệu đồng/người (ước tính)</dd></div>' : '') +
+        (region.provinces ? '<div><dt>Tỉnh/thành</dt><dd>' + Geo.esc(region.provinces) + '</dd></div>' : '') +
+        (region.strengths ? '<div><dt>Thế mạnh</dt><dd>' + Geo.esc(region.strengths) + '</dd></div>' : '') +
+        (region.challenges ? '<div><dt>Thách thức</dt><dd>' + Geo.esc(region.challenges) + '</dd></div>' : '') +
         '</dl>' +
+        '<p class="small muted mt-3">Số liệu làm tròn phục vụ học tập, tham khảo Niên giám thống kê và SGK Địa lí 12.</p>' +
         '<a class="btn btn--secondary btn--sm btn--block mt-4" href="login.html">Đăng nhập để xem toàn bộ</a>' +
         '</div>';
     }

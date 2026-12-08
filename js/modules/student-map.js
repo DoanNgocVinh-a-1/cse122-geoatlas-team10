@@ -42,6 +42,12 @@
     function findRegion(id) { return regions.filter(function (r) { return r.id === id; })[0]; }
     function findPlace(id) { return places.filter(function (p) { return p.id === id; })[0]; }
 
+    function densityText(region) {
+      if (!region || !region.area) return '—';
+      if (region.id === 'r8') return '— (vùng biển, đảo)';
+      return Geo.num(Math.round(region.pop / region.area)) + ' người/km²';
+    }
+
     function filteredPlaces() {
       var needle = GeoAPI.normalize(state.search);
       return places.filter(function (place) {
@@ -105,11 +111,17 @@
         '<dl class="detail-list mt-3">' +
         '<div><dt>Diện tích</dt><dd>' + Geo.num(region.area) + ' km²</dd></div>' +
         '<div><dt>Dân số</dt><dd>' + Geo.num(region.pop) + ' người</dd></div>' +
+        '<div><dt>Mật độ dân số</dt><dd>' + densityText(region) + '</dd></div>' +
         '<div><dt>Địa hình</dt><dd>' + Geo.esc(region.terrain) + '</dd></div>' +
         '<div><dt>Khí hậu</dt><dd>' + Geo.esc(region.climate) + '</dd></div>' +
         '<div><dt>Kinh tế</dt><dd>' + Geo.esc(region.economy) + '</dd></div>' +
+        (region.grdp ? '<div><dt>GRDP bình quân</dt><dd>' + Geo.num(region.grdp) + ' triệu đồng/người (ước tính)</dd></div>' : '') +
+        (region.provinces ? '<div><dt>Tỉnh/thành</dt><dd>' + Geo.esc(region.provinces) + '</dd></div>' : '') +
+        (region.strengths ? '<div><dt>Thế mạnh</dt><dd>' + Geo.esc(region.strengths) + '</dd></div>' : '') +
+        (region.challenges ? '<div><dt>Thách thức</dt><dd>' + Geo.esc(region.challenges) + '</dd></div>' : '') +
         '<div><dt>Bài học</dt><dd>' + Geo.num(lessonCount) + ' bài đã xuất bản</dd></div>' +
         '</dl>' +
+        '<p class="small muted mt-3">Số liệu làm tròn phục vụ học tập, tham khảo Niên giám thống kê và SGK Địa lí 12.</p>' +
         (regionPlaces.length ? '<hr><p class="small muted mb-2">Địa danh trong vùng</p><div class="demo-list">' +
           regionPlaces.map(function (p) {
             return '<button class="demo-item" type="button" data-place-id="' + p.id + '"><span><span class="strong">' + Geo.esc(p.name) + '</span><br><span class="muted">' + Geo.esc(p.type) + '</span></span><span class="small muted">›</span></button>';
@@ -129,7 +141,7 @@
       }
       var activeRegions = regions.filter(function (r) { return r.status !== 'archived'; });
       panel.innerHTML = '<div class="card">' +
-        '<div class="between"><h3>Bảy vùng địa lý</h3><span class="badge badge--muted">Chú giải</span></div>' +
+        '<div class="between"><h3>Bảy vùng và biển đảo</h3><span class="badge badge--muted">Chú giải</span></div>' +
         '<p class="small muted mt-2 mb-3">Chọn một vùng trên bản đồ hoặc trong danh sách để xem diện tích, dân số và bài học liên quan.</p>' +
         '<div class="map-legend">' + activeRegions.map(function (r) {
           return '<button class="map-legend-btn" type="button" data-show-region="' + r.id + '">' +
