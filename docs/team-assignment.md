@@ -4,9 +4,9 @@
 
 | Mã | Họ tên | Vai trò nhóm | Phụ trách chính | Nhánh Git |
 | --- | --- | --- | --- | --- |
-| SV1 | Nguyễn Anh Vũ | Thành viên | Trang Khách + Học sinh, bảng kê màn hình | `feature/sv1-khach-hocsinh` |
+| SV1 | Nguyễn Anh Vũ | Nhóm trưởng, chủ repo | Trang Khách + Học sinh, bảng kê màn hình | `feature/sv1-khach-hocsinh` |
 | SV2 | Dương Văn Tú | Thành viên | Trang Giáo viên (dựng nội dung, giao/chấm bài) | `feature/sv2-giaovien` |
-| SV3 | Đoàn Ngọc Vinh | Nhóm trưởng, chủ repo | Trang Quản trị + dùng chung + trang lỗi, hợp nhất `dev`, tài liệu | `feature/sv3-admin-shared` |
+| SV3 | Đoàn Ngọc Vinh | Thành viên | Trang Quản trị + dùng chung + trang lỗi, hợp nhất `dev`, tài liệu | `feature/sv3-admin-shared` |
 
 ## 2. Phân công theo màn hình
 
@@ -44,7 +44,7 @@ Mỗi người phải làm chủ và giảng giải được một luồng từ 
 
 | Mốc | Nội dung | Thời hạn | Người chịu trách nhiệm |
 | --- | --- | --- | --- |
-| Mốc 1 | Chốt đề tài, phân tích nghiệp vụ, bảng kê màn hình, thiết kế, khung repo | 06/12/2026 | Cả nhóm, SV3 tổng hợp |
+| Mốc 1 | Chốt đề tài, phân tích nghiệp vụ, bảng kê màn hình, thiết kế, khung repo | 06/12/2026 | Cả nhóm, SV1 tổng hợp |
 | Mốc 2 | Hoàn thiện giao diện và tương tác theo vai trò | _cập nhật_ | SV1, SV2, SV3 |
 | Mốc 3 | Dữ liệu, trạng thái, responsive, kiểm thử | _cập nhật_ | Cả nhóm |
 | Mốc 4 | Báo cáo, video OBS, bảo vệ | _cập nhật_ | Cả nhóm |
