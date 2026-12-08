@@ -8,7 +8,7 @@ GeoAtlas là đồ án môn CSE122 gồm 24 trang HTML tĩnh, chạy hoàn toàn
 - [Bảng kê màn hình theo vai trò](docs/screen-list.md)
 - [Phân công công việc và quy ước Git](docs/team-assignment.md)
 - [Liên kết thiết kế Figma/Canva](design/figma-link.txt)
-- [Bộ thiết kế giao diện (PDF, 13 trang)](design/GeoAtlas-Mockup.pdf)
+- [Bộ thiết kế giao diện (PDF, 27 trang)](design/GeoAtlas-Mockup.pdf)
 
 ## Cách chạy
 

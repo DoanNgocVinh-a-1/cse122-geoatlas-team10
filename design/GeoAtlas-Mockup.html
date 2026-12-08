@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<title>GeoAtlas — Thiết kế giao diện (Mockup)</title>
+<title>GeoAtlas — Bản mô phỏng giao diện 24 màn hình</title>
 <style>
   @page { size: 338.7mm 190.5mm; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -30,9 +30,9 @@
   .cover-inner { position: relative; z-index: 2; padding: 22mm 24mm; height: 100%; display: flex; flex-direction: column; }
   .brand { display: flex; align-items: center; gap: 5mm; font-size: 13pt; letter-spacing: .12em; text-transform: uppercase; opacity: .92; }
   .brand svg { width: 11mm; height: 11mm; }
-  .cover h1 { font-size: 46pt; line-height: 1.05; margin-top: auto; font-weight: 800; letter-spacing: -.01em; }
-  .cover h1 span { display: block; font-size: 21pt; font-weight: 500; opacity: .82; margin-top: 4mm; letter-spacing: .01em; }
-  .cover .rule { width: 40mm; height: 1.6mm; background: #ffe58a; border-radius: 2mm; margin: 10mm 0; }
+  .cover h1 { font-size: 44pt; line-height: 1.05; margin-top: auto; font-weight: 800; letter-spacing: -.01em; }
+  .cover h1 span { display: block; font-size: 20pt; font-weight: 500; opacity: .85; margin-top: 4mm; letter-spacing: .01em; }
+  .cover .rule { width: 40mm; height: 1.6mm; background: #ffe58a; border-radius: 2mm; margin: 9mm 0; }
   .cover .meta { display: flex; gap: 12mm; font-size: 12pt; opacity: .95; margin-top: 2mm; }
   .cover .meta b { display: block; font-size: 15pt; font-weight: 700; margin-top: 1mm; }
   .cover .foot { margin-top: auto; display: flex; justify-content: space-between; font-size: 10.5pt; opacity: .8; }
@@ -45,16 +45,16 @@
   .divider { margin: 6mm 20mm 0; height: .5mm; background: linear-gradient(90deg, #0fa37f, #dfeae6 60%); border-radius: 1mm; }
 
   /* ---- Sitemap ---- */
-  .cols { display: flex; gap: 7mm; padding: 8mm 20mm 0; }
-  .col { flex: 1; background: #fff; border: .4mm solid #e2ece8; border-radius: 4mm; padding: 6mm; box-shadow: 0 1mm 3mm rgba(13,32,25,.05); }
-  .col h3 { font-size: 13pt; color: #0d2019; display: flex; align-items: center; gap: 3mm; margin-bottom: 3mm; }
-  .col h3 .dot { width: 5mm; height: 5mm; border-radius: 2mm; background: #0fa37f; }
-  .col h3 .tag { margin-left: auto; font-size: 8.5pt; font-weight: 700; color: #0b8a6c; background: #e6f6f1; border-radius: 10mm; padding: 1mm 3mm; }
-  .col ul { list-style: none; font-size: 10.5pt; color: #33463f; }
-  .col li { padding: 1.6mm 0; border-bottom: .3mm dashed #e6eeeb; display: flex; gap: 2.5mm; }
+  .cols { display: flex; gap: 4mm; padding: 8mm 20mm 0; }
+  .col { flex: 1; background: #fff; border: .4mm solid #e2ece8; border-radius: 4mm; padding: 4.5mm 4mm; box-shadow: 0 1mm 3mm rgba(13,32,25,.05); }
+  .col h3 { font-size: 11pt; color: #0d2019; display: flex; align-items: center; gap: 2.2mm; margin-bottom: 2.5mm; white-space: nowrap; }
+  .col h3 .dot { width: 4mm; height: 4mm; border-radius: 1.6mm; background: #0fa37f; flex: none; }
+  .col h3 .tag { margin-left: auto; font-size: 8pt; font-weight: 700; color: #0b8a6c; background: #e6f6f1; border-radius: 10mm; padding: .8mm 2.2mm; }
+  .col ul { list-style: none; font-size: 9pt; color: #33463f; }
+  .col li { padding: 1.4mm 0; border-bottom: .3mm dashed #e6eeeb; display: flex; gap: 2mm; line-height: 1.3; }
   .col li:last-child { border-bottom: none; }
-  .col li i { font-style: normal; color: #8aa79d; font-size: 8.5pt; width: 6mm; flex: none; }
-  .sitemap-note { margin: 7mm 20mm 0; font-size: 10pt; color: #5a756c; }
+  .col li i { font-style: normal; color: #8aa79d; font-size: 8pt; width: 5mm; flex: none; padding-top: .3mm; }
+  .sitemap-note { margin: 6.5mm 20mm 0; font-size: 9.5pt; color: #5a756c; line-height: 1.5; }
   .sitemap-note b { color: #0b8a6c; }
 
   /* ---- Screen slide ---- */
@@ -64,16 +64,17 @@
   .bar { height: 7.5mm; background: #eef4f2; display: flex; align-items: center; gap: 1.6mm; padding: 0 3.5mm; border-bottom: .3mm solid #e0eae7; }
   .bar .d { width: 2.6mm; height: 2.6mm; border-radius: 50%; background: #cfdcd7; }
   .bar .d:nth-child(1) { background: #ffb3ad; } .bar .d:nth-child(2) { background: #ffe0a3; } .bar .d:nth-child(3) { background: #b9e6c9; }
-  .bar .url { flex: 1; margin-left: 3mm; height: 4.6mm; background: #fff; border-radius: 2.5mm; font-size: 7.6pt; color: #7d938b; display: flex; align-items: center; padding: 0 3mm; border: .3mm solid #e3ecea; }
+  .bar .url { flex: 1; margin-left: 3mm; height: 4.6mm; background: #fff; border-radius: 2.5mm; font-size: 7.6pt; color: #7d938b; display: flex; align-items: center; padding: 0 3mm; border: .3mm solid #e3ecea; white-space: nowrap; overflow: hidden; }
   .shot img { display: block; width: 100%; height: auto; }
   .side { flex: 1; display: flex; flex-direction: column; }
-  .side .role { display: inline-block; align-self: flex-start; font-size: 9pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #0b8a6c; background: #e6f6f1; border-radius: 2mm; padding: 1.6mm 3.5mm; }
+  .side .role { display: inline-block; align-self: flex-start; font-size: 9pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; border-radius: 2mm; padding: 1.6mm 3.5mm; color: #0b8a6c; background: #e6f6f1; }
   .side h3 { font-size: 17pt; font-weight: 800; color: #0d2019; margin: 4mm 0 2mm; line-height: 1.2; }
   .side .cap { font-size: 10.5pt; color: #51695f; line-height: 1.55; }
   .side ul { list-style: none; margin-top: 5mm; font-size: 10pt; color: #33463f; }
   .side li { display: flex; gap: 2.6mm; padding: 1.5mm 0; line-height: 1.45; }
   .side li::before { content: ""; flex: none; width: 2.4mm; height: 2.4mm; margin-top: 1.8mm; border-radius: .8mm; background: #0fa37f; }
-  .side .foot { margin-top: auto; font-size: 8.5pt; color: #9ab1a9; letter-spacing: .04em; }
+  .side .meta { margin-top: auto; font-size: 8.6pt; color: #7d938b; line-height: 1.5; border-top: .3mm solid #dde8e4; padding-top: 2.5mm; }
+  .side .meta b { color: #33463f; font-weight: 600; }
 
   .pagefoot { position: absolute; left: 20mm; right: 20mm; bottom: 8mm; display: flex; justify-content: space-between; font-size: 8.5pt; color: #9ab1a9; letter-spacing: .04em; }
 
@@ -93,16 +94,17 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>
       GeoAtlas · Địa lý THPT
     </div>
-    <h1>Thiết kế giao diện<span>Hệ thống website dạy và học Địa lý</span></h1>
+    <h1>Bản mô phỏng giao diện<span>24 màn hình theo vai trò · Hệ thống dạy và học Địa lý</span></h1>
     <div class="rule"></div>
     <div class="meta">
       <div>Môn học<b>CSE122</b></div>
       <div>Nhóm<b>Team10</b></div>
-      <div>Phạm vi<b>24 màn hình</b></div>
+      <div>Phạm vi<b>24/24 màn hình</b></div>
     </div>
+    <div style="font-size:11pt;opacity:.9;margin-top:4mm;">Thành viên: Nguyễn Anh Vũ · Dương Văn Tú · Đoàn Ngọc Vinh</div>
     <div class="foot">
-      <span>Minh chứng thiết kế · Phiên bản 1.0</span>
-      <span>Tháng 12 / 2026</span>
+      <span>Minh chứng thiết kế Figma/Canva · Bản 2.0</span>
+      <span>08 / 12 / 2026</span>
     </div>
   </div>
 </section>
@@ -110,288 +112,205 @@
 <!-- 2. SITEMAP -->
 <section class="slide">
   <div class="head">
-    <div><div class="kick">Sơ đồ màn hình</div><h2>Bản đồ 24 trang theo vai trò</h2></div>
+    <div><div class="kick">Sơ đồ màn hình</div><h2>Bảng kiểm kê 24 màn hình theo vai trò</h2></div>
     <div class="no">02</div>
   </div>
   <div class="divider"></div>
   <div class="cols">
     <div class="col">
-      <h3><span class="dot"></span>Khách / Công khai<span class="tag">5</span></h3>
+      <h3><span class="dot"></span>Khách<span class="tag">5</span></h3>
       <ul>
-        <li><i>01</i>Trang chủ giới thiệu</li>
-        <li><i>02</i>Xem trước nội dung</li>
-        <li><i>03</i>Đăng ký tài khoản</li>
-        <li><i>04</i>Đăng nhập</li>
-        <li><i>05</i>Quên mật khẩu</li>
+        <li><i>1</i>Trang chủ Khách</li>
+        <li><i>2</i>Preview bản đồ mẫu</li>
+        <li><i>3</i>Đăng ký</li>
+        <li><i>4</i>Đăng nhập</li>
+        <li><i>5</i>Quên mật khẩu</li>
       </ul>
     </div>
     <div class="col">
       <h3><span class="dot"></span>Học sinh<span class="tag">6</span></h3>
       <ul>
-        <li><i>06</i>Bảng điều khiển</li>
-        <li><i>07</i>Bản đồ tương tác</li>
-        <li><i>08</i>Lớp chuyên đề</li>
-        <li><i>09</i>Giáo trình bài học</li>
+        <li><i>6</i>Bảng điều khiển</li>
+        <li><i>7</i>Bản đồ tương tác</li>
+        <li><i>8</i>Lớp chồng thông tin</li>
+        <li><i>9</i>Giáo trình (8 bài)</li>
         <li><i>10</i>Quiz ôn tập</li>
-        <li><i>11</i>Nộp bài tập</li>
+        <li><i>11</i>Nộp bài</li>
       </ul>
     </div>
     <div class="col">
       <h3><span class="dot"></span>Giáo viên<span class="tag">5</span></h3>
       <ul>
         <li><i>12</i>Bảng điều khiển</li>
-        <li><i>13</i>Quản lý vùng &amp; địa danh</li>
-        <li><i>14</i>Dựng bản đồ</li>
+        <li><i>13</i>Quản lý vùng/địa danh</li>
+        <li><i>14</i>Dựng bản đồ/lớp chồng</li>
         <li><i>15</i>Soạn bài học</li>
-        <li><i>16</i>Giao &amp; chấm bài</li>
+        <li><i>16</i>Giao và chấm bài</li>
       </ul>
     </div>
     <div class="col">
       <h3><span class="dot"></span>Quản trị<span class="tag">3</span></h3>
       <ul>
-        <li><i>17</i>Bảng điều khiển</li>
+        <li><i>17</i>Dashboard Admin</li>
         <li><i>18</i>Quản lý tài khoản</li>
-        <li><i>19</i>Cấu hình hệ thống</li>
-        <li><br></li>
-        <li><br></li>
+        <li><i>19</i>Cấu hình và vùng</li>
       </ul>
     </div>
     <div class="col">
-      <h3><span class="dot"></span>Dùng chung<span class="tag">5</span></h3>
+      <h3><span class="dot"></span>Dùng chung<span class="tag">3</span></h3>
       <ul>
-        <li><i>20</i>Hồ sơ cá nhân</li>
+        <li><i>20</i>Hồ sơ</li>
         <li><i>21</i>Thông báo</li>
         <li><i>22</i>Cài đặt</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3><span class="dot"></span>Hệ thống<span class="tag">2</span></h3>
+      <ul>
         <li><i>23</i>Lỗi 403</li>
         <li><i>24</i>Lỗi 404</li>
       </ul>
     </div>
   </div>
-  <div class="sitemap-note">Luồng chính: <b>Đăng nhập</b> → <b>Bảng điều khiển</b> → <b>Bản đồ tương tác</b> → <b>Giáo trình / Quiz</b>. Giáo viên soạn bài và giao bài; học sinh nhận thông báo và nộp bài; quản trị theo dõi tài khoản và cấu hình.</div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 02</span></div>
+  <div class="sitemap-note">Đủ <b>24/24 màn hình</b> trong <b>docs/screen-list.md</b> đều có bản mô phỏng; số thứ tự trên bộ thiết kế trùng với bảng kê màn hình. Luồng chính: <b>Đăng nhập</b> → <b>Bảng điều khiển</b> → <b>Bản đồ tương tác</b> → <b>Giáo trình / Quiz / Nộp bài</b>. Giáo viên soạn học liệu và giao bài; quản trị theo dõi tài khoản và cấu hình.</div>
+  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Bản mô phỏng giao diện · 02</span></div>
 </section>
 
-<!-- 3. TRANG CHỦ -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 01 · Khách</div><h2>Trang chủ giới thiệu</h2></div><div class="no">03</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/index.html</span></div><img src="screens/01-trang-chu.png" alt="Trang chủ"></div></div>
-    <div class="side">
-      <span class="role">Khách</span>
-      <h3>Điểm vào của website</h3>
-      <p class="cap">Hero giới thiệu sản phẩm, lời gọi hành động rõ ràng và các khối tính năng chính của hệ thống.</p>
-      <ul>
-        <li>Nút “Bắt đầu học” và “Đăng nhập” ngay trên hero</li>
-        <li>Thẻ giới thiệu 3 nhóm tính năng: bản đồ, giáo trình, quiz</li>
-        <li>Điều hướng công khai tới trang xem trước và đăng ký</li>
-      </ul>
-      <div class="foot">Tệp: pages/index.html · Chủ sở hữu: SV1</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 03</span></div>
-</section>
+<div id="screens"></div>
 
-<!-- 4. ĐĂNG NHẬP -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 04 · Khách</div><h2>Đăng nhập</h2></div><div class="no">04</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/login.html</span></div><img src="screens/02-dang-nhap.png" alt="Đăng nhập"></div></div>
-    <div class="side">
-      <span class="role">Khách</span>
-      <h3>Xác thực người dùng</h3>
-      <p class="cap">Form đăng nhập tối giản, có gợi ý tài khoản mẫu cho việc chấm đồ án và liên kết khôi phục mật khẩu.</p>
-      <ul>
-        <li>Kiểm tra email / mật khẩu, báo lỗi ngay tại ô nhập</li>
-        <li>Chuyển hướng theo vai trò sau khi đăng nhập</li>
-        <li>Tài khoản mẫu: admin / teacher / student @geoatlas.vn</li>
-      </ul>
-      <div class="foot">Tệp: pages/login.html · Chủ sở hữu: SV1</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 04</span></div>
-</section>
-
-<!-- 5. ĐĂNG KÝ -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 03 · Khách</div><h2>Đăng ký tài khoản</h2></div><div class="no">05</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/register.html</span></div><img src="screens/03-dang-ky.png" alt="Đăng ký"></div></div>
-    <div class="side">
-      <span class="role">Khách</span>
-      <h3>Tạo tài khoản học sinh</h3>
-      <p class="cap">Form đăng ký có kiểm tra ràng buộc dữ liệu và thông báo lỗi thân thiện, giữ bố cục đồng nhất với trang đăng nhập.</p>
-      <ul>
-        <li>Kiểm tra họ tên, email, mật khẩu, xác nhận mật khẩu</li>
-        <li>Chỉ báo độ mạnh mật khẩu trực quan</li>
-        <li>Điều khoản sử dụng và liên kết về trang đăng nhập</li>
-      </ul>
-      <div class="foot">Tệp: pages/register.html · Chủ sở hữu: SV1</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 05</span></div>
-</section>
-
-<!-- 6. BẢN ĐỒ -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 07 · Học sinh</div><h2>Bản đồ tương tác 7 vùng</h2></div><div class="no">06</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/student-map.html</span></div><img src="screens/04-ban-do.png" alt="Bản đồ"></div></div>
-    <div class="side">
-      <span class="role">Học sinh</span>
-      <h3>Khám phá vùng và địa danh</h3>
-      <p class="cap">Bản đồ SVG 7 vùng kinh tế – địa lý với pin địa danh, chú giải màu và panel thông tin bên phải.</p>
-      <ul>
-        <li>Tìm kiếm, lọc theo vùng, zoom 100–200%</li>
-        <li>Bấm vùng hoặc pin để xem diện tích, dân số, kinh tế</li>
-        <li>Liên kết nhanh sang lớp chuyên đề và bài học</li>
-      </ul>
-      <div class="foot">Tệp: pages/student-map.html · Chủ sở hữu: SV3</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 06</span></div>
-</section>
-
-<!-- 7. LỚP CHUYÊN ĐỀ -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 08 · Học sinh</div><h2>Lớp chuyên đề bản đồ</h2></div><div class="no">07</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/student-layers.html</span></div><img src="screens/05-lop-chong.png" alt="Lớp chuyên đề"></div></div>
-    <div class="side">
-      <span class="role">Học sinh</span>
-      <h3>Chồng lớp dữ liệu địa lý</h3>
-      <p class="cap">Bật/tắt các lớp như khí hậu, đất, dân cư, giao thông để so sánh và rút ra mối quan hệ giữa các yếu tố.</p>
-      <ul>
-        <li>Danh sách lớp với chú giải họa tiết riêng</li>
-        <li>Giữ màu lớp trùng khớp với chú giải bản đồ</li>
-        <li>Diễn giải nhanh khi nhiều lớp cùng bật</li>
-      </ul>
-      <div class="foot">Tệp: pages/student-layers.html · Chủ sở hữu: SV3</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 07</span></div>
-</section>
-
-<!-- 8. GIÁO TRÌNH -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 09 · Học sinh</div><h2>Giáo trình bài học</h2></div><div class="no">08</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/student-textbook.html?bai=l1</span></div><img src="screens/06-giao-trinh.png" alt="Giáo trình"></div></div>
-    <div class="side">
-      <span class="role">Học sinh</span>
-      <h3>Bài đọc có ảnh và sơ đồ</h3>
-      <p class="cap">Trang bài học dạng sách giáo khoa: mục lục bên trái, nội dung chi tiết, ảnh minh hoạ và sơ đồ SVG.</p>
-      <ul>
-        <li>Mỗi bài một trang, điều hướng bài trước / bài sau</li>
-        <li>Ảnh Wikimedia có ghi nguồn, giấy phép; sơ đồ vẽ bằng SVG</li>
-        <li>Nút ôn tập bằng quiz ở cuối bài</li>
-      </ul>
-      <div class="foot">Tệp: pages/student-textbook.html · Chủ sở hữu: SV2</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 08</span></div>
-</section>
-
-<!-- 9. QUIZ -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 10 · Học sinh</div><h2>Quiz ôn tập</h2></div><div class="no">09</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/student-quiz.html</span></div><img src="screens/07-quiz.png" alt="Quiz"></div></div>
-    <div class="side">
-      <span class="role">Học sinh</span>
-      <h3>Luyện tập trắc nghiệm</h3>
-      <p class="cap">Mỗi lượt bốc 10 câu ngẫu nhiên đủ các vùng, ưu tiên câu chưa làm để các lượt không lặp lại.</p>
-      <ul>
-        <li>Thanh tiến độ và đồng hồ đếm thời gian</li>
-        <li>Chấm điểm tức thì, hiển thị đáp án đúng</li>
-        <li>Lưu kết quả vào hồ sơ học sinh</li>
-      </ul>
-      <div class="foot">Tệp: pages/student-quiz.html · Chủ sở hữu: SV3</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 09</span></div>
-</section>
-
-<!-- 10. DASHBOARD HỌC SINH -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 06 · Học sinh</div><h2>Bảng điều khiển học sinh</h2></div><div class="no">10</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/student-dashboard.html</span></div><img src="screens/08-dashboard-hs.png" alt="Dashboard học sinh"></div></div>
-    <div class="side">
-      <span class="role">Học sinh</span>
-      <h3>Tổng quan tiến độ học tập</h3>
-      <p class="cap">Thẻ số liệu vùng đã khám phá, bài đã đọc, điểm quiz trung bình và bài tập cần nộp; kèm lối tắt vào các khu vực chính.</p>
-      <ul>
-        <li>Tiến độ theo vùng và danh sách bài học gợi ý</li>
-        <li>Bài tập sắp đến hạn với trạng thái rõ ràng</li>
-        <li>Menu trái dùng chung, thống nhất mọi vai trò</li>
-      </ul>
-      <div class="foot">Tệp: pages/student-dashboard.html · Chủ sở hữu: SV2</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 10</span></div>
-</section>
-
-<!-- 11. DASHBOARD GIÁO VIÊN -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 12 · Giáo viên</div><h2>Bảng điều khiển giáo viên</h2></div><div class="no">11</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/teacher-dashboard.html</span></div><img src="screens/09-dashboard-gv.png" alt="Dashboard giáo viên"></div></div>
-    <div class="side">
-      <span class="role">Giáo viên</span>
-      <h3>Theo dõi lớp và chấm bài</h3>
-      <p class="cap">Bảng số liệu học sinh, bài đang mở, số bài chờ chấm và điểm trung bình; kèm danh sách bài nộp cần xử lý.</p>
-      <ul>
-        <li>Bảng học sinh có tìm kiếm và lọc theo lớp / trạng thái</li>
-        <li>Panel “Chờ chấm” với nút chấm nhanh</li>
-        <li>Nút hành động chính “Giao bài mới”</li>
-      </ul>
-      <div class="foot">Tệp: pages/teacher-dashboard.html · Chủ sở hữu: SV1</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 11</span></div>
-</section>
-
-<!-- 12. DASHBOARD ADMIN -->
-<section class="slide">
-  <div class="head"><div><div class="kick">Màn hình 17 · Quản trị</div><h2>Bảng điều khiển quản trị</h2></div><div class="no">12</div></div>
-  <div class="divider"></div>
-  <div class="body">
-    <div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">geoatlas.vn/pages/admin-dashboard.html</span></div><img src="screens/10-dashboard-admin.png" alt="Dashboard quản trị"></div></div>
-    <div class="side">
-      <span class="role">Quản trị viên</span>
-      <h3>Sức khoẻ hệ thống</h3>
-      <p class="cap">Thẻ số liệu tổng người dùng, giáo viên, học sinh, bài học; biểu đồ hoạt động gần đây và nhật ký thao tác.</p>
-      <ul>
-        <li>Tổng quan tài khoản, nội dung và lượt truy cập</li>
-        <li>Lối tắt quản lý tài khoản và cấu hình hệ thống</li>
-        <li>Nhật ký hoạt động của người dùng</li>
-      </ul>
-      <div class="foot">Tệp: pages/admin-dashboard.html · Chủ sở hữu: SV1</div>
-    </div>
-  </div>
-  <div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Thiết kế giao diện · 12</span></div>
-</section>
-
-<!-- 13. CLOSING -->
+<!-- CLOSING -->
 <section class="slide end">
   <div>
     <h2>Cảm ơn đã xem</h2>
-    <p>GeoAtlas · Hệ thống dạy và học Địa lý THPT</p>
+    <p>GeoAtlas · Bản mô phỏng 24 màn hình · CSE122 · Team10</p>
     <div class="links">
       Mã nguồn: github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10<br>
-      Danh sách màn hình: docs/screen-list.md · Nhóm Team10 · CSE122
+      Bảng kê màn hình: docs/screen-list.md · Tệp thiết kế: design/GeoAtlas-Mockup.pdf
     </div>
   </div>
 </section>
+
+<script>
+  var SCREENS = [
+    { n: 1, group: 'Khách', title: 'Trang chủ Khách', file: 'pages/index.html', crud: 'R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/01-trang-chu.png',
+      cap: 'Điểm vào của website: giới thiệu khóa Địa lý, vùng nổi bật và điều hướng vào học liệu.',
+      bullets: ['Hero giới thiệu sản phẩm với nút bắt đầu học', 'Bản đồ Việt Nam minh hoạ 7 vùng', 'Khối tính năng và lộ trình học'] },
+    { n: 2, group: 'Khách', title: 'Preview bản đồ mẫu', file: 'pages/visitor-preview.html', crud: 'R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/02-visitor-preview.png',
+      cap: 'Xem thử bản đồ tương tác công khai, bấm vào vùng hoặc pin để xem thông tin địa lý cơ bản.',
+      bullets: ['Bản đồ 7 vùng ở chế độ chỉ đọc', 'Pin gợi ý: Sa Pa, Vịnh Hạ Long, Đà Lạt', 'Nút đăng nhập / tạo tài khoản'] },
+    { n: 3, group: 'Khách', title: 'Đăng ký', file: 'pages/register.html', crud: 'C', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/03-dang-ky.png',
+      cap: 'Tạo tài khoản học sinh/giáo viên với kiểm tra hợp lệ biểu mẫu ngay tại ô nhập.',
+      bullets: ['Kiểm tra họ tên, email, mật khẩu', 'Chỉ báo độ mạnh mật khẩu', 'Liên kết sang trang đăng nhập'] },
+    { n: 4, group: 'Khách', title: 'Đăng nhập', file: 'pages/login.html', crud: 'C (phiên)', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/04-dang-nhap.png',
+      cap: 'Đăng nhập theo vai trò, ghi nhớ phiên và chuyển hướng đúng vai trò sau khi xác thực.',
+      bullets: ['Tài khoản demo cho 3 vai trò', 'Hiện / ẩn mật khẩu', 'Liên kết quên mật khẩu và đăng ký'] },
+    { n: 5, group: 'Khách', title: 'Quên mật khẩu', file: 'pages/forgot-password.html', crud: 'C (yêu cầu)', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/05-quen-mat-khau.png',
+      cap: 'Gửi yêu cầu đặt lại mật khẩu (mô phỏng) và xác nhận qua email.',
+      bullets: ['Nhập email để nhận liên kết đặt lại', 'Thông báo gửi thành công', 'Quay lại trang đăng nhập'] },
+    { n: 6, group: 'Học sinh', title: 'Bảng điều khiển', file: 'pages/student-dashboard.html', crud: 'R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/06-dashboard-hs.png',
+      cap: 'Tổng quan tiến độ học theo vùng, điểm quiz gần đây và bài tập sắp tới hạn.',
+      bullets: ['Thẻ tiến độ và điểm trung bình', 'Danh sách bài học gợi ý', 'Bài tập sắp đến hạn'] },
+    { n: 7, group: 'Học sinh', title: 'Bản đồ tương tác', file: 'pages/student-map.html', crud: 'R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/07-ban-do.png',
+      cap: 'Duyệt bản đồ 7 vùng, tìm kiếm địa danh, zoom và bấm xem chi tiết kèm bài học liên quan.',
+      bullets: ['Tìm kiếm, lọc vùng, zoom 100–200%', 'Pin địa danh, tooltip, panel chi tiết', 'Liên kết lớp chuyên đề và bài học'] },
+    { n: 8, group: 'Học sinh', title: 'Lớp chồng thông tin', file: 'pages/student-layers.html', crud: 'R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/08-lop-chong.png',
+      cap: 'Bật/tắt các lớp khí hậu – địa hình – dân cư, chú giải dùng họa tiết khác nhau.',
+      bullets: ['4 lớp chuyên đề chồng lên bản đồ', 'Chú giải họa tiết riêng từng lớp', 'Diễn giải khi nhiều lớp cùng bật'] },
+    { n: 9, group: 'Học sinh', title: 'Giáo trình (8 bài)', file: 'pages/student-textbook.html', crud: 'R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/09-giao-trinh.png',
+      cap: 'Đọc kiến thức từng vùng dạng sách giáo khoa; mỗi bài một trang, có bảng, hộp ghi chú, ảnh kèm nguồn và sơ đồ.',
+      bullets: ['Mục lục 8 bài, chuyển bài trước / sau', 'Ảnh Wikimedia ghi nguồn, sơ đồ SVG', 'Nút ôn tập bằng quiz cuối bài'] },
+    { n: 10, group: 'Học sinh', title: 'Quiz ôn tập', file: 'pages/student-quiz.html', crud: 'C/R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/10-quiz.png',
+      cap: 'Làm 10 câu ngẫu nhiên đủ 8 vùng, chấm điểm, xem giải thích và lưu kết quả vào hồ sơ.',
+      bullets: ['10 câu mỗi lượt, ưu tiên câu chưa làm', 'Thanh tiến độ và đồng hồ', 'Chấm điểm tức thì, lưu kết quả'] },
+    { n: 11, group: 'Học sinh', title: 'Nộp bài', file: 'pages/student-submission.html', crud: 'C/R', owner: 'Nguyễn Anh Vũ',
+      img: 'screens/11-nop-bai.png',
+      cap: 'Chọn bài tập được giao, làm bài, nộp và xem điểm cùng phản hồi của giáo viên.',
+      bullets: ['Danh sách bài được giao kèm hạn nộp', 'Vùng làm bài có kiểm tra tối thiểu', 'Trạng thái nộp và phản hồi'] },
+    { n: 12, group: 'Giáo viên', title: 'Bảng điều khiển', file: 'pages/teacher-dashboard.html', crud: 'R', owner: 'Dương Văn Tú',
+      img: 'screens/12-dashboard-gv.png',
+      cap: 'Tổng quan lớp: học sinh, điểm, bài nộp chờ chấm và hoạt động gần đây.',
+      bullets: ['Thẻ số liệu: học sinh, bài mở, chờ chấm', 'Bảng học sinh lọc theo lớp / trạng thái', 'Panel chờ chấm với nút chấm nhanh'] },
+    { n: 13, group: 'Giáo viên', title: 'Quản lý vùng/địa danh', file: 'pages/teacher-region-manage.html', crud: 'C/R/U/D', owner: 'Dương Văn Tú',
+      img: 'screens/13-quan-ly-vung.png',
+      cap: 'Thêm, sửa, xóa vùng và địa danh; nhập đặc điểm, tọa độ cho từng địa danh.',
+      bullets: ['Bảng vùng và địa danh', 'Biểu mẫu thêm/sửa có kiểm tra hợp lệ', 'Xác nhận trước khi xóa'] },
+    { n: 14, group: 'Giáo viên', title: 'Dựng bản đồ/lớp chồng', file: 'pages/teacher-map-build.html', crud: 'C/R/U/D', owner: 'Dương Văn Tú',
+      img: 'screens/14-dung-ban-do.png',
+      cap: 'Dựng bản đồ, định nghĩa lớp khí hậu/địa hình/dân cư và sắp thứ tự lớp.',
+      bullets: ['Chọn vùng và đặt pin trên canvas', 'Định nghĩa lớp, màu và họa tiết', 'Đổi thứ tự lớp chồng'] },
+    { n: 15, group: 'Giáo viên', title: 'Soạn bài học', file: 'pages/teacher-lesson-build.html', crud: 'C/R/U/D', owner: 'Dương Văn Tú',
+      img: 'screens/15-soan-bai.png',
+      cap: 'Soạn bài học gắn với vùng và lớp bản đồ, lưu nháp và xuất bản.',
+      bullets: ['Trình soạn nội dung bài học', 'Gắn vùng và lớp bản đồ', 'Lưu nháp / xuất bản'] },
+    { n: 16, group: 'Giáo viên', title: 'Giao và chấm bài', file: 'pages/teacher-assignment.html', crud: 'C/R/U', owner: 'Dương Văn Tú',
+      img: 'screens/16-giao-cham-bai.png',
+      cap: 'Giao bài theo lớp, đặt hạn nộp, chấm điểm và gửi phản hồi cho học sinh.',
+      bullets: ['Giao bài theo lớp kèm hạn nộp', 'Danh sách bài nộp theo trạng thái', 'Chấm điểm và phản hồi'] },
+    { n: 17, group: 'Quản trị', title: 'Dashboard Admin', file: 'pages/admin-dashboard.html', crud: 'R', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/17-dashboard-admin.png',
+      cap: 'Xem người dùng, nội dung, hoạt động và số liệu tổng quan của hệ thống.',
+      bullets: ['Thẻ số liệu hệ thống', 'Hoạt động gần đây', 'Lối tắt sang quản lý tài khoản, cấu hình'] },
+    { n: 18, group: 'Quản trị', title: 'Quản lý tài khoản', file: 'pages/admin-user-management.html', crud: 'C/R/U/D', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/18-quan-ly-tai-khoan.png',
+      cap: 'Tạo, khóa/mở, gán vai trò và lớp cho tài khoản người dùng.',
+      bullets: ['Tìm kiếm, lọc theo vai trò / trạng thái / lớp', 'Thao tác hàng loạt', 'Khóa/mở và đổi vai trò'] },
+    { n: 19, group: 'Quản trị', title: 'Cấu hình và vùng', file: 'pages/admin-config.html', crud: 'C/R/U', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/19-cau-hinh.png',
+      cap: 'Quản lý vùng, loại lớp bản đồ và cấu hình hệ thống: năm học, điểm đạt, số lượt.',
+      bullets: ['Cấu hình năm học, điểm đạt, số lượt', 'Quản lý vùng và loại lớp bản đồ', 'Lưu cấu hình có xác nhận'] },
+    { n: 20, group: 'Dùng chung', title: 'Hồ sơ', file: 'pages/profile.html', crud: 'R/U', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/20-ho-so.png',
+      cap: 'Xem và sửa thông tin cá nhân, ảnh đại diện; hiển thị vai trò, lớp và hoạt động gần đây.',
+      bullets: ['Thẻ hồ sơ: vai trò, lớp, điểm trung bình', 'Sửa họ tên, email', 'Nhật ký hoạt động của tôi'] },
+    { n: 21, group: 'Dùng chung', title: 'Thông báo', file: 'pages/notifications.html', crud: 'R/U', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/21-thong-bao.png',
+      cap: 'Danh sách thông báo, đánh dấu đã đọc và lọc theo loại.',
+      bullets: ['Lọc theo loại thông báo', 'Đánh dấu đã đọc từng mục', 'Badge số chưa đọc trên thanh điều hướng'] },
+    { n: 22, group: 'Dùng chung', title: 'Cài đặt', file: 'pages/settings.html', crud: 'R/U', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/22-cai-dat.png',
+      cap: 'Đổi mật khẩu và chọn giao diện sáng/tối cho tài khoản.',
+      bullets: ['Đổi mật khẩu có xác nhận', 'Chuyển giao diện sáng / tối', 'Lưu tuỳ chọn người dùng'] },
+    { n: 23, group: 'Hệ thống', title: 'Không có quyền (403)', file: 'pages/403.html', crud: '—', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/23-loi-403.png',
+      cap: 'Báo lỗi 403 khi tài khoản không đủ quyền, gợi ý quay lại đúng vai trò.',
+      bullets: ['Thông điệp lỗi rõ ràng', 'Nút đổi tài khoản / về trang chủ', 'Minh hoạ trực quan'] },
+    { n: 24, group: 'Hệ thống', title: 'Không tìm thấy (404)', file: 'pages/404.html', crud: '—', owner: 'Đoàn Ngọc Vinh',
+      img: 'screens/24-loi-404.png',
+      cap: 'Báo lỗi 404 khi đường dẫn không tồn tại, đưa người dùng về trang chủ.',
+      bullets: ['Thông điệp và minh hoạ thân thiện', 'Gợi ý tìm kiếm nhanh', 'Nút về trang chủ'] }
+  ];
+
+  var pad = function (n) { return n < 10 ? '0' + n : String(n); };
+  document.getElementById('screens').innerHTML = SCREENS.map(function (s) {
+    return '<section class="slide" id="s' + s.n + '">' +
+      '<div class="head"><div><div class="kick">Màn hình ' + pad(s.n) + ' · ' + s.group + '</div>' +
+      '<h2>' + s.title + '</h2></div><div class="no">' + pad(s.n) + '</div></div>' +
+      '<div class="divider"></div>' +
+      '<div class="body">' +
+        '<div class="shot"><div class="frame"><div class="bar"><span class="d"></span><span class="d"></span><span class="d"></span>' +
+        '<span class="url">geoatlas.vn/' + s.file + '</span></div>' +
+        '<img src="' + s.img + '" alt="' + s.title + '"></div></div>' +
+        '<div class="side"><span class="role">' + s.group + '</span>' +
+        '<h3>' + s.title + '</h3>' +
+        '<p class="cap">' + s.cap + '</p>' +
+        '<ul>' + s.bullets.map(function (b) { return '<li>' + b + '</li>'; }).join('') + '</ul>' +
+        '<div class="meta"><b>CRUD:</b> ' + s.crud + ' &nbsp;·&nbsp; <b>Người phụ trách:</b> ' + s.owner + '<br><b>Tệp:</b> ' + s.file + '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pagefoot"><span>GeoAtlas · CSE122 · Team10</span><span>Bản mô phỏng giao diện · ' + pad(s.n + 2) + '</span></div>' +
+      '</section>';
+  }).join('');
+</script>
 
 </body>
 </html>

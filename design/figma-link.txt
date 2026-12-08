@@ -1,20 +1,14 @@
-GeoAtlas - Liên kết thiết kế
+GeoAtlas — Liên kết thiết kế
 ============================
 
-Dán link Figma hoặc Canva của nhóm vào dòng dưới đây, sau khi đã bật quyền
-xem cho người có link (Anyone with the link / Người có liên kết).
+Bản mô phỏng giao diện (24/24 màn hình, 27 trang):
+https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10/blob/main/design/GeoAtlas-Mockup.pdf
 
-Link thiết kế: <DÁN_LINK_FIGMA_HOẶC_CANVA_VÀO_ĐÂY>
+Minh chứng thay thế được chấp nhận cho Mốc 1 (bảng kê 24 màn hình):
+https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10/blob/main/docs/screen-list.md
 
-Bộ thiết kế sẵn sàng để nhập:
-- design/GeoAtlas-Mockup.pdf  (13 trang: bìa, sơ đồ 24 màn hình, 10 màn hình mockup, trang kết)
-- design/GeoAtlas-Mockup.html (nguồn của bộ thiết kế, ảnh chụp tại design/screens/)
-Cách dùng: vào Canva > Create a design > Import file > chọn GeoAtlas-Mockup.pdf >
-Share > Anyone with the link > copy link rồi dán vào dòng "Link thiết kế" ở trên.
-
-Lưu ý:
-- Mở quyền xem công khai, không để chế độ riêng tư, nếu không giảng viên không mở được.
-- Nếu nhóm chưa kịp dựng Figma/Canva, minh chứng thay thế được chấp nhận là
-  liên kết docs/screen-list.md trên GitHub (xem yêu cầu mốc 1).
-- Nội dung thiết kế tối thiểu nên có: trang chủ, đăng nhập/đăng ký, dashboard học sinh,
-  bản đồ tương tác, quiz, dashboard giáo viên, quản lý tài khoản.
+Ghi chú:
+- Bộ thiết kế gồm bìa, bảng kiểm kê 24 màn hình, 24 trang chi tiết từng màn hình và trang kết.
+- Tệp nguồn: design/GeoAtlas-Mockup.html, ảnh chụp tại design/screens/.
+- Khi nhóm tạo xong link Canva/Figma công khai, thay link ở mục đầu bằng link Canva/Figma.
+- Link Canva/Figma phải bật "Anyone with the link / Người có liên kết" để giảng viên mở được.
