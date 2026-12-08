@@ -1,9 +1,9 @@
 # Đề tài: GeoAtlas — Hệ thống hỗ trợ giảng dạy và học tập Địa lý THPT
 
 > **Môn học:** CSE122 — Phát triển ứng dụng Frontend
-> **Nhóm:** TeamXX (thay số nhóm thật)
+> **Nhóm:** Team10
 > **Thành viên:** SV1 — _Họ tên_, SV2 — _Họ tên_, SV3 — _Họ tên_
-> **Kho mã nguồn:** _dán link GitHub Public_
+> **Kho mã nguồn:** https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10
 > **Thiết kế:** _dán link Figma/Canva đã mở quyền xem_
 > **Ngày chốt đề tài:** 08/12/2026
 
@@ -90,6 +90,6 @@ Phân công chi tiết: [`docs/team-assignment.md`](team-assignment.md).
 
 ## 12. Liên kết
 
-- Kho mã nguồn: _dán link GitHub Public_
+- Kho mã nguồn: https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10
 - Thiết kế Figma/Canva: _dán link đã mở quyền xem_
 - Bảng kê màn hình: [`docs/screen-list.md`](screen-list.md)
