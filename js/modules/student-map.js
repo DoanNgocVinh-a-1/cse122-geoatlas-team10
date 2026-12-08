@@ -85,6 +85,20 @@
       });
     }
 
+    function keyCitiesHTML(region) {
+      if (!region.keyCities || !region.keyCities.length) return '';
+      return '<div><dt>Thành phố trọng điểm</dt><dd>' + region.keyCities.map(function (c) {
+        return '<span class="strong">' + Geo.esc(c.name) + '</span> – ' + Geo.esc(c.role);
+      }).join('<br>') + '</dd></div>';
+    }
+
+    function linksHTML(region) {
+      if (!region.links || !region.links.length) return '';
+      return '<div><dt>Liên hệ vùng</dt><dd>' + region.links.map(function (l) {
+        return '• ' + Geo.esc(l);
+      }).join('<br>') + '</dd></div>';
+    }
+
     function renderMap() {
       var pins = filteredPlaces();
       stage.innerHTML = GeoMapSVG.render({ pins: pins, activeId: state.activeRegion, pinLabels: true, chrome: true });
@@ -135,8 +149,10 @@
         '<div><dt>Kinh tế</dt><dd>' + Geo.esc(region.economy) + '</dd></div>' +
         (region.grdp ? '<div><dt>GRDP bình quân</dt><dd>' + Geo.num(region.grdp) + ' triệu đồng/người (ước tính)</dd></div>' : '') +
         (region.provinces ? '<div><dt>Tỉnh/thành</dt><dd>' + Geo.esc(region.provinces) + '</dd></div>' : '') +
+        keyCitiesHTML(region) +
         (region.strengths ? '<div><dt>Thế mạnh</dt><dd>' + Geo.esc(region.strengths) + '</dd></div>' : '') +
         (region.challenges ? '<div><dt>Thách thức</dt><dd>' + Geo.esc(region.challenges) + '</dd></div>' : '') +
+        linksHTML(region) +
         '<div><dt>Bài học</dt><dd>' + Geo.num(lessonCount) + ' bài đã xuất bản</dd></div>' +
         '</dl>' +
         '<p class="small muted mt-3">Số liệu làm tròn phục vụ học tập, tham khảo Niên giám thống kê và SGK Địa lí 12.</p>' +

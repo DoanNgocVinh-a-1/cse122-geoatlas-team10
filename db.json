@@ -103,6 +103,18 @@
             "provinces": "Hà Nội, Hải Phòng, Bắc Ninh, Hưng Yên, Hải Dương, Thái Bình, Nam Định, Hà Nam, Ninh Bình",
             "strengths": "Công nghiệp – dịch vụ, nông nghiệp thâm canh, lao động dồi dào",
             "challenges": "Mật độ dân số cao, ô nhiễm sông – không khí, ùn tắc và ngập úng đô thị",
+            "keyCities": [
+                { "name": "Hà Nội", "role": "thủ đô, trung tâm chính trị – kinh tế – văn hoá" },
+                { "name": "Hải Phòng", "role": "cảng biển lớn nhất phía Bắc, cửa ngõ ra biển" },
+                { "name": "Bắc Ninh", "role": "công nghiệp điện tử, đô thị công nghiệp" },
+                { "name": "Nam Định", "role": "dệt may, cảng biển" },
+                { "name": "Ninh Bình", "role": "du lịch Tràng An – Bái Đính" }
+            ],
+            "links": [
+                "Trục Hà Nội – Hải Phòng – Quảng Ninh là hành lang kinh tế ven biển phía Bắc",
+                "Sông Hồng nối đồng bằng với Việt Trì – Lào Cai và vùng Tây Bắc",
+                "Là thị trường tiêu thụ, cung ứng lao động – hàng hoá cho Bắc Trung Bộ"
+            ],
             "landmarkCount": 7,
             "status": "active",
             "updatedAt": "2026-12-01T10:00:00"
@@ -119,6 +131,18 @@
             "provinces": "Hà Giang, Cao Bằng, Lạng Sơn, Quảng Ninh, Lào Cai, Yên Bái, Sơn La, Điện Biên, Lai Châu, Thái Nguyên, Tuyên Quang",
             "strengths": "Thủy điện, khoáng sản, cây ôn đới, du lịch núi cao, kinh tế cửa khẩu",
             "challenges": "Địa hình chia cắt, giao thông khó khăn, rừng suy giảm, thu nhập còn thấp",
+            "keyCities": [
+                { "name": "Thái Nguyên", "role": "luyện kim, cơ khí" },
+                { "name": "Việt Trì", "role": "công nghiệp hoá chất" },
+                { "name": "Lào Cai", "role": "cửa khẩu quốc tế, khai thác apatit" },
+                { "name": "Sơn La", "role": "thuỷ điện Sơn La" },
+                { "name": "Hạ Long", "role": "du lịch vịnh, cảng than" }
+            ],
+            "links": [
+                "Cung cấp điện, nước và khoáng sản cho Đồng bằng sông Hồng",
+                "Hành lang kinh tế Côn Minh – Lào Cai – Hà Nội – Hải Phòng",
+                "Rừng đầu nguồn điều tiết lũ, bảo vệ đồng bằng sông Hồng"
+            ],
             "landmarkCount": 6,
             "status": "active",
             "updatedAt": "2026-11-28T09:30:00"
@@ -135,6 +159,17 @@
             "provinces": "Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị, Thừa Thiên Huế",
             "strengths": "Cảng biển nước sâu, du lịch di sản, nông lâm kết hợp, năng lượng",
             "challenges": "Bão, lũ, hạn hán, cát bay; hạ tầng còn chưa đồng bộ",
+            "keyCities": [
+                { "name": "Thanh Hoá", "role": "lọc hoá dầu Nghi Sơn" },
+                { "name": "Vinh", "role": "công nghiệp, cảng Cửa Lò" },
+                { "name": "Đồng Hới", "role": "du lịch Phong Nha – Kẻ Bàng" },
+                { "name": "Huế", "role": "cố đô, di sản văn hoá" }
+            ],
+            "links": [
+                "Cầu nối Bắc – Nam trên quốc lộ 1A và đường sắt Bắc – Nam",
+                "Cửa ngõ ra biển của Lào qua cửa khẩu Lao Bảo, Cầu Treo",
+                "Hành lang kinh tế Đông – Tây nối biển Đông với Thái Lan – Myanmar"
+            ],
             "landmarkCount": 5,
             "status": "active",
             "updatedAt": "2026-11-25T14:20:00"
@@ -151,6 +186,17 @@
             "provinces": "Đà Nẵng, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận, Bình Thuận",
             "strengths": "Du lịch biển, thủy sản, cảng biển, điện gió – điện mặt trời",
             "challenges": "Mùa khô kéo dài, xâm nhập mặn, thiếu nước ngọt cho sản xuất",
+            "keyCities": [
+                { "name": "Đà Nẵng", "role": "trung tâm kinh tế, cảng biển lớn miền Trung" },
+                { "name": "Quy Nhơn", "role": "cảng biển, du lịch" },
+                { "name": "Nha Trang", "role": "du lịch biển, nuôi trồng thuỷ sản" },
+                { "name": "Phan Thiết", "role": "du lịch, nước mắm" }
+            ],
+            "links": [
+                "Hành lang kinh tế Đông – Tây qua Đà Nẵng nối Lào, Thái Lan",
+                "Quốc lộ 14, 19, 26 kết nối với Tây Nguyên",
+                "Chuỗi đô thị du lịch biển Đà Nẵng – Nha Trang – Phan Thiết"
+            ],
             "landmarkCount": 6,
             "status": "active",
             "updatedAt": "2026-11-22T11:00:00"
@@ -167,6 +213,17 @@
             "provinces": "Kon Tum, Gia Lai, Đắk Lắk, Đắk Nông, Lâm Đồng",
             "strengths": "Cà phê, hồ tiêu, cao su, thủy điện, du lịch sinh thái",
             "challenges": "Hạn hán, hạ thấp nước ngầm, mất rừng, phụ thuộc nông sản thô",
+            "keyCities": [
+                { "name": "Buôn Ma Thuột", "role": "thủ phủ cà phê" },
+                { "name": "Pleiku", "role": "cửa ngõ, chế biến nông sản" },
+                { "name": "Đà Lạt", "role": "du lịch, rau hoa ôn đới" },
+                { "name": "Bảo Lộc", "role": "chè, tơ lụa" }
+            ],
+            "links": [
+                "Cung cấp cà phê, hồ tiêu, cao su cho Đông Nam Bộ và xuất khẩu",
+                "Thuỷ điện Sê San, Srêpốk cấp điện cho miền Nam",
+                "Quốc lộ 14 nối Đà Nẵng – Tây Nguyên – TP. Hồ Chí Minh"
+            ],
             "landmarkCount": 4,
             "status": "active",
             "updatedAt": "2026-11-30T16:45:00"
@@ -183,6 +240,17 @@
             "provinces": "TP. Hồ Chí Minh, Bình Dương, Đồng Nai, Bà Rịa – Vũng Tàu, Bình Phước, Tây Ninh",
             "strengths": "Công nghiệp chế biến, cảng biển, dịch vụ, dầu khí",
             "challenges": "Ô nhiễm môi trường, ùn tắc giao thông, ngập đô thị",
+            "keyCities": [
+                { "name": "TP. Hồ Chí Minh", "role": "đầu tàu kinh tế, cảng Cát Lái" },
+                { "name": "Biên Hoà", "role": "công nghiệp chế biến" },
+                { "name": "Thủ Dầu Một", "role": "công nghiệp gỗ, điện tử" },
+                { "name": "Vũng Tàu", "role": "cảng biển, dầu khí" }
+            ],
+            "links": [
+                "Đầu mối giao thương với Đồng bằng sông Cửu Long qua quốc lộ 1A, 50",
+                "Hành lang xuyên Á qua cửa khẩu Mộc Bài, Xa Mát sang Campuchia",
+                "Cung cấp hàng công nghiệp, dịch vụ cho Tây Nguyên và Nam Trung Bộ"
+            ],
             "landmarkCount": 5,
             "status": "active",
             "updatedAt": "2026-12-02T08:10:00"
@@ -199,6 +267,17 @@
             "provinces": "Cần Thơ, Long An, Tiền Giang, Bến Tre, Trà Vinh, Vĩnh Long, Đồng Tháp, An Giang, Kiên Giang, Hậu Giang, Sóc Trăng, Bạc Liêu, Cà Mau",
             "strengths": "Lúa gạo, thủy sản, trái cây xuất khẩu, du lịch sông nước",
             "challenges": "Xâm nhập mặn, sụt lún, sạt lở bờ sông – biển, đất phèn",
+            "keyCities": [
+                { "name": "Cần Thơ", "role": "trung tâm vùng, cảng Cái Cui" },
+                { "name": "Mỹ Tho", "role": "cầu Rạch Miễu nối Bến Tre" },
+                { "name": "Rạch Giá", "role": "cảng, kinh tế biển" },
+                { "name": "Cà Mau", "role": "nuôi trồng, chế biến thuỷ sản" }
+            ],
+            "links": [
+                "Nối TP. Hồ Chí Minh qua quốc lộ 1A, 50 và cao tốc Trung Lương – Mỹ Thuận",
+                "Sông Tiền – sông Hậu gắn với Đông Nam Bộ và Campuchia",
+                "Xuất khẩu gạo, thuỷ sản qua cảng Cần Thơ, Cà Mau"
+            ],
             "landmarkCount": 6,
             "status": "active",
             "updatedAt": "2026-12-03T15:00:00"
@@ -215,6 +294,17 @@
             "provinces": "Vùng biển – thềm lục địa và các đảo, quần đảo (Phú Quốc, Côn Đảo, Cát Bà, Lý Sơn…)",
             "strengths": "Hải sản, dầu khí, du lịch đảo, giao thông hàng hải",
             "challenges": "Bão, khai thác quá mức, ô nhiễm rác thải nhựa, bảo vệ chủ quyền biển đảo",
+            "keyCities": [
+                { "name": "Phú Quốc", "role": "thành phố đảo, du lịch" },
+                { "name": "Côn Đảo", "role": "di tích lịch sử, du lịch" },
+                { "name": "Cát Bà", "role": "vườn quốc gia, du lịch" },
+                { "name": "Lý Sơn", "role": "hành tỏi, du lịch" }
+            ],
+            "links": [
+                "Kinh tế biển gắn với dầu khí, thuỷ sản, du lịch đảo",
+                "Cảng nước sâu và tuyến hàng hải quốc tế nối các vùng kinh tế",
+                "Giữ vững chủ quyền, an ninh trên biển và hải đảo"
+            ],
             "landmarkCount": 3,
             "status": "active",
             "updatedAt": "2026-11-29T10:25:00"
