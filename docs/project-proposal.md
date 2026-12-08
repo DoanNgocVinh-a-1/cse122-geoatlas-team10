@@ -74,9 +74,9 @@ Các thực thể: người dùng, vùng, địa danh, lớp bản đồ, bài h
 | Mốc | Nội dung | Thời hạn |
 | --- | --- | --- |
 | Mốc 1 | Chốt đề tài, phân tích nghiệp vụ, bảng kê màn hình, thiết kế Figma/Canva, khung repo | 06/12/2026 |
-| Mốc 2 | Hoàn thiện giao diện + tương tác theo từng vai trò | _cập nhật_ |
-| Mốc 3 | Hoàn thiện dữ liệu, trạng thái, responsive, kiểm thử | _cập nhật_ |
-| Mốc 4 | Báo cáo, video OBS, bảo vệ | _cập nhật_ |
+| Mốc 2 | Giao diện HTML/CSS chuẩn ngữ nghĩa, responsive & design system | 23:59 20/12/2026 |
+| Mốc 3 | Tương tác JavaScript, Mock API & hoàn thiện nghiệp vụ đầu-cuối | 23:59 03/01/2027 |
+| Mốc 4 | Video OBS giảng giải, báo cáo AI, kiểm thử & triển khai demo | 23:59 15/01/2027 |
 
 Phân công chi tiết: [`docs/team-assignment.md`](team-assignment.md).
 

@@ -45,6 +45,6 @@ Mỗi người phải làm chủ và giảng giải được một luồng từ 
 | Mốc | Nội dung | Thời hạn | Người chịu trách nhiệm |
 | --- | --- | --- | --- |
 | Mốc 1 | Chốt đề tài, phân tích nghiệp vụ, bảng kê màn hình, thiết kế, khung repo | 06/12/2026 | Cả nhóm, SV1 tổng hợp |
-| Mốc 2 | Hoàn thiện giao diện và tương tác theo vai trò | _cập nhật_ | SV1, SV2, SV3 |
-| Mốc 3 | Dữ liệu, trạng thái, responsive, kiểm thử | _cập nhật_ | Cả nhóm |
-| Mốc 4 | Báo cáo, video OBS, bảo vệ | _cập nhật_ | Cả nhóm |
+| Mốc 2 | Giao diện HTML/CSS chuẩn ngữ nghĩa, responsive & design system | 23:59 20/12/2026 | SV1, SV2, SV3 |
+| Mốc 3 | Tương tác JavaScript, Mock API & hoàn thiện nghiệp vụ đầu-cuối | 23:59 03/01/2027 | Cả nhóm |
+| Mốc 4 | Video OBS giảng giải, báo cáo AI, kiểm thử & triển khai demo | 23:59 15/01/2027 | Cả nhóm |
