@@ -12,7 +12,7 @@
 
 ## 2. Phân công theo màn hình
 
-Xem cột "Người phụ trách" trong [`docs/screen-list.md`](screen-list.md).
+Xem cột "Người phụ trách" trong [`docs/screen-list.md`](screen-list.md). Danh sách 24 thẻ để nhập vào Bảng công việc LMS nằm tại [`docs/task-board.md`](task-board.md).
 
 - **SV1 (11 màn hình):** trang chủ, preview, đăng ký, đăng nhập, quên mật khẩu, dashboard HS, bản đồ, lớp chồng, giáo trình, quiz, nộp bài.
 - **SV2 (5 màn hình):** dashboard GV, quản lý vùng/địa danh, dựng bản đồ/lớp, soạn bài học, giao và chấm bài.
