@@ -48,3 +48,12 @@ Mỗi người phải làm chủ và giảng giải được một luồng từ 
 | Mốc 2 | Giao diện HTML/CSS chuẩn ngữ nghĩa, responsive & design system | 23:59 20/12/2026 | SV1, SV2, SV3 |
 | Mốc 3 | Tương tác JavaScript, Mock API & hoàn thiện nghiệp vụ đầu-cuối | 23:59 03/01/2027 | Cả nhóm |
 | Mốc 4 | Video OBS giảng giải, báo cáo AI, kiểm thử & triển khai demo | 23:59 15/01/2027 | Cả nhóm |
+
+Lịch từng phần việc theo thành viên (hạn nội bộ trước hạn LMS):
+
+| Thành viên | Mốc 2 — giao diện HTML/CSS (hạn LMS 20/12) | Mốc 3 — JS, Mock API, nghiệp vụ (hạn LMS 03/01) | Mốc 4 — video OBS, báo cáo AI (hạn LMS 15/01) |
+| --- | --- | --- | --- |
+| SV1 — Nguyễn Anh Vũ (11 màn: 1–11) | 18/12/2026 | 30/12/2026 | Video 01–11 + báo cáo cá nhân: 12/01/2027 |
+| SV2 — Dương Văn Tú (5 màn: 12–16) | 17/12/2026 | 31/12/2026 | Video 12–16: 11/01/2027 |
+| SV3 — Đoàn Ngọc Vinh (8 màn: 17–24) | 19/12/2026 | 02/01/2027 (gồm hợp nhất `dev`) | Video 17–24 + tổng hợp báo cáo nhóm: 13/01/2027 |
+| Cả nhóm | 20/12/2026: rà soát, merge `dev` | 03/01/2027: kiểm thử tích hợp | 14/01/2027: triển khai demo công khai + README; 15/01/2027 nộp Mốc 4 |
