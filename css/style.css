@@ -309,8 +309,11 @@ fieldset.field legend { padding: 0; }
 .check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-2); }
 .check-row { display: inline-flex; align-items: center; gap: var(--sp-2); min-height: 32px; font-size: var(--fs-sm); }
 .check-row input { accent-color: var(--primary); width: 16px; height: 16px; }
-.map-stage { transition: transform 160ms ease-out; transform-origin: 50% 25%; }
+.map-stage { transition: transform 160ms ease-out; transform-origin: 0 0; will-change: transform; }
 .map-canvas { overflow: hidden; }
+.map-canvas.is-zoomed { cursor: grab; touch-action: none; }
+.map-canvas.is-zoomed.is-dragging { cursor: grabbing; }
+.map-canvas.is-dragging .map-stage { transition: none; }
 .table-toolbar { display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center; padding: var(--sp-4) var(--sp-5); border-bottom: 1px solid var(--border); }
 .table-toolbar .select { width: auto; min-width: 150px; }
 .table-count { padding: 0 var(--sp-5); margin-top: var(--sp-3); font-size: var(--fs-xs); color: var(--text-muted); }

@@ -17,7 +17,7 @@
     if (iconHolder) iconHolder.innerHTML = Geo.icon('search', 18);
 
     var student = GeoAPI.currentUser() || { id: 'u4' };
-    var state = { zoom: 100, search: '', regionFilter: '', activeRegion: null, activePlace: null };
+    var state = { zoom: 100, panX: 0, panY: 0, search: '', regionFilter: '', activeRegion: null, activePlace: null };
     var regions = [], places = [], lessons = [];
     var params = new URLSearchParams(location.search);
     if (params.get('q')) { state.search = params.get('q'); searchEl.value = state.search; }
@@ -60,8 +60,26 @@
       });
     }
 
+    function maxPan() {
+      var z = state.zoom / 100;
+      return {
+        x: Math.max(0, stage.offsetWidth * z - canvas.clientWidth),
+        y: Math.max(0, stage.offsetHeight * z - canvas.clientHeight)
+      };
+    }
+
+    function centerPan() {
+      var max = maxPan();
+      state.panX = -max.x / 2;
+      state.panY = -max.y / 2;
+    }
+
     function applyZoom() {
-      stage.style.transform = 'scale(' + (state.zoom / 100) + ')';
+      var max = maxPan();
+      state.panX = Math.min(0, Math.max(-max.x, state.panX));
+      state.panY = Math.min(0, Math.max(-max.y, state.panY));
+      stage.style.transform = 'translate(' + state.panX + 'px, ' + state.panY + 'px) scale(' + (state.zoom / 100) + ')';
+      canvas.classList.toggle('is-zoomed', state.zoom > 100);
       Geo.qsa('[data-zoom]').forEach(function (btn) {
         btn.setAttribute('aria-pressed', Number(btn.getAttribute('data-zoom')) === state.zoom ? 'true' : 'false');
       });
@@ -183,9 +201,12 @@
     }
 
     // Sự kiện bản đồ
+    var suppressClickUntil = 0;
     canvas.addEventListener('click', function (e) {
+      if (Date.now() < suppressClickUntil) { suppressClickUntil = 0; e.preventDefault(); return; }
       if (e.target.closest('[data-zoom]')) {
         state.zoom = Number(e.target.closest('[data-zoom]').getAttribute('data-zoom'));
+        centerPan();
         applyZoom();
         return;
       }
@@ -211,6 +232,33 @@
       e.preventDefault();
       target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
     });
+
+    // Kéo để di chuyển bản đồ khi đã phóng to
+    var drag = null;
+    canvas.addEventListener('pointerdown', function (e) {
+      if (state.zoom <= 100 || e.button !== 0 || e.target.closest('.map-zoom')) return;
+      drag = { id: e.pointerId, x: e.clientX, y: e.clientY, panX: state.panX, panY: state.panY, moved: false };
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener('pointermove', function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 5) return;
+      drag.moved = true;
+      canvas.classList.add('is-dragging');
+      var max = maxPan();
+      state.panX = Math.min(0, Math.max(-max.x, drag.panX + dx));
+      state.panY = Math.min(0, Math.max(-max.y, drag.panY + dy));
+      stage.style.transform = 'translate(' + state.panX + 'px, ' + state.panY + 'px) scale(' + (state.zoom / 100) + ')';
+    });
+    function endDrag(e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      if (drag.moved) suppressClickUntil = Date.now() + 300;
+      drag = null;
+      canvas.classList.remove('is-dragging');
+    }
+    canvas.addEventListener('pointerup', endDrag);
+    canvas.addEventListener('pointercancel', endDrag);
 
     canvas.addEventListener('pointermove', function (e) {
       var pinEl = e.target.closest('.map-pin');
@@ -286,11 +334,15 @@
     if (resetBtn) resetBtn.addEventListener('click', function () {
       searchEl.value = '';
       filterEl.value = '';
-      state = { zoom: 100, search: '', regionFilter: '', activeRegion: null, activePlace: null };
+      state = { zoom: 100, panX: 0, panY: 0, search: '', regionFilter: '', activeRegion: null, activePlace: null };
       renderMap();
       showDefaultPanel();
       Geo.toast('Đã đặt lại bản đồ.', 'info');
     });
+
+    window.addEventListener('resize', Geo.debounce(function () {
+      if (state.zoom > 100) { centerPan(); applyZoom(); }
+    }, 150));
 
     function load() {
       canvas.setAttribute('aria-busy', 'true');
