@@ -6,6 +6,12 @@ xem cho người có link (Anyone with the link / Người có liên kết).
 
 Link thiết kế: <DÁN_LINK_FIGMA_HOẶC_CANVA_VÀO_ĐÂY>
 
+Bộ thiết kế sẵn sàng để nhập:
+- design/GeoAtlas-Mockup.pdf  (13 trang: bìa, sơ đồ 24 màn hình, 10 màn hình mockup, trang kết)
+- design/GeoAtlas-Mockup.html (nguồn của bộ thiết kế, ảnh chụp tại design/screens/)
+Cách dùng: vào Canva > Create a design > Import file > chọn GeoAtlas-Mockup.pdf >
+Share > Anyone with the link > copy link rồi dán vào dòng "Link thiết kế" ở trên.
+
 Lưu ý:
 - Mở quyền xem công khai, không để chế độ riêng tư, nếu không giảng viên không mở được.
 - Nếu nhóm chưa kịp dựng Figma/Canva, minh chứng thay thế được chấp nhận là
