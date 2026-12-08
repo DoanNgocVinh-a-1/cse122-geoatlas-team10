@@ -2,9 +2,9 @@
 
 > **Môn học:** CSE122 — Phát triển ứng dụng Frontend
 > **Nhóm:** Team10
-> **Thành viên:** SV1 — _Họ tên_, SV2 — _Họ tên_, SV3 — _Họ tên_
+> **Thành viên:** SV1 — Nguyễn Anh Vũ, SV2 — Dương Văn Tú, SV3 — Đoàn Ngọc Vinh
 > **Kho mã nguồn:** https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10
-> **Thiết kế:** _dán link Figma/Canva đã mở quyền xem_
+> **Thiết kế:** Bản mô phỏng giao diện tại `design/GeoAtlas-Mockup.pdf` (link Canva xem `design/figma-link.txt`)
 > **Ngày chốt đề tài:** 08/12/2026
 
 ## 1. Lĩnh vực

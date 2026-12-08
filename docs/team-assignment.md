@@ -1,14 +1,12 @@
 # Phân công công việc — GeoAtlas
 
-> Thay `SV1`, `SV2`, `SV3` bằng họ tên thật của thành viên trước khi nộp.
-
 ## 1. Thành viên và vai trò
 
 | Mã | Họ tên | Vai trò nhóm | Phụ trách chính | Nhánh Git |
 | --- | --- | --- | --- | --- |
-| SV1 | _Họ tên_ | Thành viên | Trang Khách + Học sinh, bảng kê màn hình | `feature/sv1-khach-hocsinh` |
-| SV2 | _Họ tên_ | Thành viên | Trang Giáo viên (dựng nội dung, giao/chấm bài) | `feature/sv2-giaovien` |
-| SV3 | _Họ tên_ | Nhóm trưởng, chủ repo | Trang Quản trị + dùng chung + trang lỗi, hợp nhất `dev`, tài liệu | `feature/sv3-admin-shared` |
+| SV1 | Nguyễn Anh Vũ | Thành viên | Trang Khách + Học sinh, bảng kê màn hình | `feature/sv1-khach-hocsinh` |
+| SV2 | Dương Văn Tú | Thành viên | Trang Giáo viên (dựng nội dung, giao/chấm bài) | `feature/sv2-giaovien` |
+| SV3 | Đoàn Ngọc Vinh | Nhóm trưởng, chủ repo | Trang Quản trị + dùng chung + trang lỗi, hợp nhất `dev`, tài liệu | `feature/sv3-admin-shared` |
 
 ## 2. Phân công theo màn hình
 

@@ -1,6 +1,6 @@
 # Bảng kê màn hình GeoAtlas
 
-Bảng kê đầy đủ 24 màn hình theo từng vai trò. Cột **CRUD** theo quy ước C = tạo, R = xem, U = sửa, D = xóa. Cột **Người phụ trách** dùng mã SV1/SV2/SV3 (thay bằng tên thật trong `docs/project-proposal.md`).
+Bảng kê đầy đủ 24 màn hình theo từng vai trò. Cột **CRUD** theo quy ước C = tạo, R = xem, U = sửa, D = xóa. Cột **Người phụ trách** dùng mã SV1/SV2/SV3: SV1 – Nguyễn Anh Vũ, SV2 – Dương Văn Tú, SV3 – Đoàn Ngọc Vinh.
 
 ## 1. Khách (5)
 
