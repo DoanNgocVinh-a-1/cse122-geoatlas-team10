@@ -4,7 +4,7 @@
 > **Nhóm:** Team10
 > **Thành viên:** SV1 — Nguyễn Anh Vũ, SV2 — Dương Văn Tú, SV3 — Đoàn Ngọc Vinh
 > **Kho mã nguồn:** https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10
-> **Thiết kế:** Bản mô phỏng giao diện tại `design/GeoAtlas-Mockup.pdf` (link Canva xem `design/figma-link.txt`)
+> **Thiết kế:** Bản mô phỏng giao diện trên Canva: https://canva.link/l6qq6mh9hp8yrm7 (bản PDF: `design/GeoAtlas-Mockup.pdf`)
 > **Ngày chốt đề tài:** 08/12/2026
 
 ## 1. Lĩnh vực
@@ -91,5 +91,5 @@ Phân công chi tiết: [`docs/team-assignment.md`](team-assignment.md).
 ## 12. Liên kết
 
 - Kho mã nguồn: https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10
-- Thiết kế Figma/Canva: _dán link đã mở quyền xem_
+- Thiết kế Canva: https://canva.link/l6qq6mh9hp8yrm7
 - Bảng kê màn hình: [`docs/screen-list.md`](screen-list.md)

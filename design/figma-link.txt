@@ -1,7 +1,10 @@
 GeoAtlas — Liên kết thiết kế
 ============================
 
-Bản mô phỏng giao diện (24/24 màn hình, 27 trang):
+Bản mô phỏng giao diện trên Canva (24/24 màn hình, 27 trang):
+https://canva.link/l6qq6mh9hp8yrm7
+
+Bản PDF cùng nội dung (dự phòng nếu Canva không mở được):
 https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10/blob/main/design/GeoAtlas-Mockup.pdf
 
 Minh chứng thay thế được chấp nhận cho Mốc 1 (bảng kê 24 màn hình):
@@ -10,5 +13,4 @@ https://github.com/DoanNgocVinh-a-1/cse122-geoatlas-team10/blob/main/docs/screen
 Ghi chú:
 - Bộ thiết kế gồm bìa, bảng kiểm kê 24 màn hình, 24 trang chi tiết từng màn hình và trang kết.
 - Tệp nguồn: design/GeoAtlas-Mockup.html, ảnh chụp tại design/screens/.
-- Khi nhóm tạo xong link Canva/Figma công khai, thay link ở mục đầu bằng link Canva/Figma.
-- Link Canva/Figma phải bật "Anyone with the link / Người có liên kết" để giảng viên mở được.
+- Link Canva được chia sẻ ở chế độ "Bất kỳ ai có liên kết" để giảng viên mở được.
