@@ -79,9 +79,10 @@
           if (action === 'edit') openAssignmentForm(row);
           if (action === 'toggle') toggleAssignment(row);
           if (action === 'submissions') {
-            Geo.qs('#sub-assignment').value = row.id;
+            var sel = Geo.qs('#sub-assignment');
+            sel.value = row.id;
+            sel.dispatchEvent(new Event('change', { bubbles: true }));
             Geo.qs('#sub-status').value = '';
-            submissionTable.reload();
             Geo.qs('#submissions-title').scrollIntoView({ block: 'start' });
           }
         }
