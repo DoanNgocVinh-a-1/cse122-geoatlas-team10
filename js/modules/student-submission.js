@@ -107,7 +107,11 @@
         body += '<form id="submission-form" novalidate class="mt-5">' +
           '<div class="field"><label for="submission-content">Nội dung bài làm</label>' +
           '<textarea class="textarea" id="submission-content" rows="7" placeholder="Trình bày bài làm của bạn...">' + (s ? Geo.esc(s.content) : '') + '</textarea>' +
-          '<span class="hint">Tối thiểu 20 ký tự.</span></div>' +
+          '<span class="hint">Tối thiểu 20 ký tự (nếu không đính kèm tệp).</span></div>' +
+          '<div class="field mt-4"><label for="submission-file">Đính kèm tệp (tuỳ chọn)</label>' +
+          '<input class="input" id="submission-file" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.rar">' +
+          '<span class="hint">PDF, Word, ảnh, ZIP. Tối đa 2 MB.</span>' +
+          '<div id="file-info" class="mt-2"></div></div>' +
           '<div class="between mt-4"><span class="small muted">Điểm tối đa 10</span>' +
           '<button class="btn btn--primary" type="submit">' + (s ? 'Cập nhật bài nộp' : 'Nộp bài') + '</button></div>' +
           '</form>';
@@ -185,6 +189,66 @@
       renderList();
     });
 
+    var MAX_FILE_SIZE = 2 * 1024 * 1024; // 2 MB
+    var ALLOWED_TYPES = ['.pdf', '.doc', '.docx', '.jpg', '.jpeg', '.png', '.zip', '.rar'];
+    var selectedFile = null;
+
+    function formatFileSize(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+    }
+
+    function showFileInfo(file) {
+      var infoEl = Geo.qs('#file-info', panelEl);
+      if (!infoEl) return;
+      if (!file) {
+        infoEl.innerHTML = '';
+        return;
+      }
+      var icon = '📄';
+      if (file.type.startsWith('image/')) icon = '🖼️';
+      else if (file.name.endsWith('.pdf')) icon = '📕';
+      else if (file.name.endsWith('.zip') || file.name.endsWith('.rar')) icon = '📦';
+      infoEl.innerHTML = '<div class="flex" style="gap:var(--sp-2);align-items:center">' +
+        '<span>' + icon + '</span>' +
+        '<span class="grow"><strong>' + Geo.esc(file.name) + '</strong> <span class="muted">(' + formatFileSize(file.size) + ')</span></span>' +
+        '<button class="btn btn--sm" type="button" id="remove-file">✕</button></div>';
+      Geo.qs('#remove-file', infoEl).addEventListener('click', function () {
+        selectedFile = null;
+        Geo.qs('#submission-file').value = '';
+        showFileInfo(null);
+      });
+    }
+
+    panelEl.addEventListener('change', function (e) {
+      if (e.target.id === 'submission-file') {
+        var file = e.target.files[0];
+        if (!file) {
+          selectedFile = null;
+          showFileInfo(null);
+          return;
+        }
+        var ext = '.' + file.name.split('.').pop().toLowerCase();
+        if (ALLOWED_TYPES.indexOf(ext) === -1) {
+          Geo.toast('Định dạng tệp không được hỗ trợ.', 'error');
+          e.target.value = '';
+          selectedFile = null;
+          showFileInfo(null);
+          return;
+        }
+        if (file.size > MAX_FILE_SIZE) {
+          Geo.toast('Tệp quá 2 MB. Vui lòng chọn tệp nhỏ hơn.', 'error');
+          e.target.value = '';
+          selectedFile = null;
+          showFileInfo(null);
+          return;
+        }
+        selectedFile = file;
+        showFileInfo(file);
+      }
+    });
+
     panelEl.addEventListener('submit', function (e) {
       if (e.target.id !== 'submission-form') return;
       e.preventDefault();
@@ -192,8 +256,8 @@
       if (!a) return;
       var textarea = Geo.qs('#submission-content', panelEl);
       var content = textarea.value.trim();
-      if (content.length < 20) {
-        Geo.fieldError(textarea, 'Vui lòng nhập ít nhất 20 ký tự.');
+      if (!selectedFile && content.length < 20) {
+        Geo.fieldError(textarea, 'Vui lòng nhập ít nhất 20 ký tự hoặc đính kèm tệp.');
         textarea.focus();
         return;
       }
@@ -205,10 +269,33 @@
         assignmentId: a.id,
         studentId: user.id,
         content: content,
+        file: null,
         status: late ? 'late' : 'submitted',
         submittedAt: new Date().toISOString()
       };
       Geo.setBusy(btn, true, 'Đang gửi...');
+      if (selectedFile) {
+        var reader = new FileReader();
+        reader.onload = function () {
+          payload.file = {
+            name: selectedFile.name,
+            type: selectedFile.type,
+            size: selectedFile.size,
+            data: reader.result
+          };
+          submitPayload(payload, existing, btn);
+        };
+        reader.onerror = function () {
+          Geo.setBusy(btn, false);
+          Geo.toast('Không đọc được tệp.', 'error');
+        };
+        reader.readAsDataURL(selectedFile);
+      } else {
+        submitPayload(payload, existing, btn);
+      }
+    });
+
+    function submitPayload(payload, existing, btn) {
       var req = existing
         ? GeoAPI.update('submissions', existing.id, payload)
         : GeoAPI.create('submissions', Object.assign({ score: null, feedback: '' }, payload));
@@ -216,13 +303,14 @@
         var idx = submissions.findIndex(function (s) { return s.id === saved.id; });
         if (idx >= 0) submissions[idx] = saved;
         else submissions.push(saved);
+        selectedFile = null;
         Geo.toast(existing ? 'Đã cập nhật bài nộp.' : 'Đã nộp bài thành công.');
         renderAll();
       }).catch(function (err) {
         Geo.setBusy(btn, false);
         Geo.toast(err.message, 'error');
       });
-    });
+    }
 
     load();
   });
