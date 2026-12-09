@@ -4,7 +4,7 @@
 
   var DB_KEY = 'geoatlas.db.v1';
   var SESSION_KEY = 'geoatlas.session';
-  var DB_VERSION = 16;
+  var DB_VERSION = 18;
   var ID_PREFIX = {
     users: 'u', regions: 'r', places: 'p', mapLayers: 'ly', layerData: 'ld',
     lessons: 'l', quizQuestions: 'q', quizResults: 'qr', assignments: 'a',

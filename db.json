@@ -228,7 +228,13 @@
             "x": 250,
             "y": 141,
             "type": "Thành phố",
-            "desc": "Thủ đô nghìn năm văn hiến, trung tâm chính trị và giáo dục."
+            "desc": "Thủ đô nghìn năm văn hiến, trung tâm chính trị và giáo dục.",
+            "role": "Thủ đô, trung tâm chính trị – văn hoá – giáo dục của cả nước",
+            "links": [
+                "Đầu mối giao thông hướng tâm: quốc lộ 1A, 5, 18 và sân bay Nội Bài",
+                "Trung tâm đào tạo, chuyển giao công nghệ cho đồng bằng sông Hồng",
+                "Gắn với làng nghề và vùng nông nghiệp thâm canh xung quanh"
+            ]
         },
         {
             "id": "p2",
@@ -237,7 +243,13 @@
             "x": 281,
             "y": 147,
             "type": "Cảng biển",
-            "desc": "Cảng lớn nhất miền Bắc, cửa ngõ kinh tế phía bắc."
+            "desc": "Cảng lớn nhất miền Bắc, cửa ngõ kinh tế phía bắc.",
+            "role": "Cảng biển lớn nhất phía Bắc, cửa ngõ kinh tế ra biển",
+            "links": [
+                "Trục Hà Nội – Hải Phòng – Quảng Ninh là hành lang kinh tế ven biển",
+                "Cảng Lạch Huyện nối tuyến hàng hải quốc tế",
+                "Cửa ngõ xuất nhập khẩu cho đồng bằng sông Hồng và Tây Bắc"
+            ]
         },
         {
             "id": "p3",
@@ -246,7 +258,13 @@
             "x": 169,
             "y": 86,
             "type": "Núi cao",
-            "desc": "Thị trấn trong mây, khí hậu mát lạnh quanh năm."
+            "desc": "Thị trấn trong mây, khí hậu mát lạnh quanh năm.",
+            "role": "Trung tâm du lịch nghỉ dưỡng núi cao",
+            "links": [
+                "Nằm trên trục Hà Nội – Lào Cai, gần cửa khẩu quốc tế Lào Cai",
+                "Gắn với vùng chè, dược liệu và cây ôn đới của Tây Bắc",
+                "Đầu nguồn sông Hồng, điều tiết nước cho đồng bằng"
+            ]
         },
         {
             "id": "p4",
@@ -255,7 +273,13 @@
             "x": 296,
             "y": 149,
             "type": "Di sản",
-            "desc": "Di sản thiên nhiên thế giới với hàng nghìn đảo đá vôi."
+            "desc": "Di sản thiên nhiên thế giới với hàng nghìn đảo đá vôi.",
+            "role": "Di sản thiên nhiên thế giới, trung tâm du lịch biển",
+            "links": [
+                "Gắn với vùng than Cẩm Phả – Uông Bí",
+                "Kết nối hành lang ven biển Hải Phòng – Quảng Ninh",
+                "Điểm nhấn của tuyến du lịch biển đảo phía Bắc"
+            ]
         },
         {
             "id": "p5",
@@ -264,7 +288,13 @@
             "x": 230,
             "y": 47,
             "type": "Cao nguyên đá",
-            "desc": "Cao nguyên đá Đồng Văn, công viên địa chất toàn cầu."
+            "desc": "Cao nguyên đá Đồng Văn, công viên địa chất toàn cầu.",
+            "role": "Cao nguyên đá, công viên địa chất toàn cầu",
+            "links": [
+                "Sát biên giới phía Bắc, gắn với kinh tế cửa khẩu",
+                "Thuộc vùng núi đá vôi nghèo nước, phụ thuộc nguồn nước ngầm",
+                "Điểm du lịch cộng đồng gắn bảo tồn văn hoá Mông, Dao"
+            ]
         },
         {
             "id": "p6",
@@ -273,7 +303,13 @@
             "x": 316,
             "y": 331,
             "type": "Di sản",
-            "desc": "Cố đô với quần thể di tích triều Nguyễn bên sông Hương."
+            "desc": "Cố đô với quần thể di tích triều Nguyễn bên sông Hương.",
+            "role": "Cố đô, trung tâm di sản văn hoá miền Trung",
+            "links": [
+                "Trên quốc lộ 1A và đường sắt Bắc – Nam",
+                "Cửa ngõ ra biển qua cảng Chân Mây",
+                "Gắn với hành lang kinh tế Đông – Tây qua cửa khẩu Lao Bảo"
+            ]
         },
         {
             "id": "p7",
@@ -282,7 +318,13 @@
             "x": 380,
             "y": 508,
             "type": "Vịnh biển",
-            "desc": "Thành phố biển với vịnh đẹp và nghề nuôi trồng thủy sản."
+            "desc": "Thành phố biển với vịnh đẹp và nghề nuôi trồng thủy sản.",
+            "role": "Thành phố du lịch biển, trung tâm nuôi trồng thuỷ sản",
+            "links": [
+                "Nối Tây Nguyên qua quốc lộ 26 (Đà Lạt)",
+                "Cảng Nha Trang gắn với hải sản và du lịch",
+                "Nằm trên tuyến du lịch biển Đà Nẵng – Nha Trang – Phan Thiết"
+            ]
         },
         {
             "id": "p8",
@@ -291,7 +333,13 @@
             "x": 336,
             "y": 561,
             "type": "Bãi biển",
-            "desc": "Vùng biển khô hạn, nổi tiếng nước mắm và du lịch."
+            "desc": "Vùng biển khô hạn, nổi tiếng nước mắm và du lịch.",
+            "role": "Trung tâm du lịch biển, nghề nước mắm truyền thống",
+            "links": [
+                "Cửa ngõ ra biển của vùng trồng thanh long Bình Thuận",
+                "Trên quốc lộ 1A, cách TP. Hồ Chí Minh khoảng 200 km",
+                "Gắn với vùng duyên hải khô hạn, nghề cá và du lịch"
+            ]
         },
         {
             "id": "p9",
@@ -300,7 +348,13 @@
             "x": 354,
             "y": 521,
             "type": "Cao nguyên",
-            "desc": "Thành phố trên cao nguyên Lâm Viên, khí hậu ôn hòa."
+            "desc": "Thành phố trên cao nguyên Lâm Viên, khí hậu ôn hòa.",
+            "role": "Thành phố cao nguyên, trung tâm du lịch và rau hoa",
+            "links": [
+                "Nối Đông Nam Bộ qua quốc lộ 20 (Dầu Giây – Phan Thiết)",
+                "Cung cấp rau, hoa ôn đới cho TP. Hồ Chí Minh và Đông Nam Bộ",
+                "Gắn với thuỷ điện và lâm nghiệp của Lâm Đồng"
+            ]
         },
         {
             "id": "p10",
@@ -309,7 +363,13 @@
             "x": 338,
             "y": 491,
             "type": "Cao nguyên",
-            "desc": "Thủ phủ cà phê Tây Nguyên trên cao nguyên Đắk Lắk."
+            "desc": "Thủ phủ cà phê Tây Nguyên trên cao nguyên Đắk Lắk.",
+            "role": "Thủ phủ cà phê, trung tâm chế biến nông sản",
+            "links": [
+                "Quốc lộ 14 nối Đà Nẵng – Tây Nguyên – TP. Hồ Chí Minh",
+                "Cà phê, hồ tiêu xuất khẩu qua cảng Đông Nam Bộ",
+                "Trung tâm thuỷ điện và chế biến của Đắk Lắk"
+            ]
         },
         {
             "id": "p11",
@@ -318,7 +378,13 @@
             "x": 220,
             "y": 634,
             "type": "Rừng ngập mặn",
-            "desc": "Cực nam Tổ quốc, rừng ngập mặn và nuôi tôm ven biển."
+            "desc": "Cực nam Tổ quốc, rừng ngập mặn và nuôi tôm ven biển.",
+            "role": "Cực nam Tổ quốc, trung tâm nuôi trồng thuỷ sản",
+            "links": [
+                "Gắn với bán đảo Cà Mau và vùng rừng ngập mặn",
+                "Xuất khẩu tôm qua cảng Cà Mau, kết nối Đồng bằng sông Cửu Long",
+                "Điểm cuối tuyến quốc lộ 1A và đường Hồ Chí Minh"
+            ]
         },
         {
             "id": "p12",
@@ -327,7 +393,13 @@
             "x": 174,
             "y": 593,
             "type": "Đảo",
-            "desc": "Đảo lớn nhất Việt Nam, du lịch nghỉ dưỡng và hải sản."
+            "desc": "Đảo lớn nhất Việt Nam, du lịch nghỉ dưỡng và hải sản.",
+            "role": "Thành phố đảo, trung tâm du lịch nghỉ dưỡng",
+            "links": [
+                "Gần Hà Tiên – Rạch Giá, kết nối Đồng bằng sông Cửu Long bằng phà và máy bay",
+                "Cảng và sân bay quốc tế nối các trung tâm lớn",
+                "Nằm trong vùng biển Kiên Giang giàu hải sản"
+            ]
         }
     ],
     "mapLayers": [

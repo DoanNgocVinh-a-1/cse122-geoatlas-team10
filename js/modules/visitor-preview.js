@@ -36,8 +36,13 @@
         '<p class="mt-3">' + Geo.esc(place.desc) + '</p>' +
         '<dl class="detail-list mt-4">' +
         '<div><dt>Vùng</dt><dd>' + Geo.esc(region ? region.name : '—') + '</dd></div>' +
+        (place.role ? '<div><dt>Vai trò</dt><dd>' + Geo.esc(place.role) + '</dd></div>' : '') +
         '<div><dt>Diện tích vùng</dt><dd>' + (region ? Geo.num(region.area) + ' km²' : '—') + '</dd></div>' +
         '<div><dt>Dân số vùng</dt><dd>' + (region ? Geo.num(region.pop) + ' người' : '—') + '</dd></div>' +
+        '<div><dt>Kinh tế</dt><dd>' + (region ? Geo.esc(region.economy) : '—') + '</dd></div>' +
+        (place.links && place.links.length ? '<div><dt>Liên hệ</dt><dd>' + place.links.map(function (l) {
+          return '• ' + Geo.esc(l);
+        }).join('<br>') + '</dd></div>' : '') +
         '</dl>' +
         '<a class="btn btn--primary btn--sm btn--block mt-4" href="register.html">Học đầy đủ</a>' +
         '</div>';

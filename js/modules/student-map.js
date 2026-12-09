@@ -101,9 +101,13 @@
         '<p class="small muted mt-2">' + Geo.esc(region ? region.name : '') + '</p>' +
         '<p class="mt-3">' + Geo.esc(place.desc) + '</p>' +
         '<dl class="detail-list mt-4">' +
+        (place.role ? '<div><dt>Vai trò</dt><dd>' + Geo.esc(place.role) + '</dd></div>' : '') +
         '<div><dt>Diện tích vùng</dt><dd>' + (region ? Geo.num(region.area) + ' km²' : '—') + '</dd></div>' +
         '<div><dt>Dân số vùng</dt><dd>' + (region ? Geo.num(region.pop) + ' người' : '—') + '</dd></div>' +
         '<div><dt>Kinh tế</dt><dd>' + (region ? Geo.esc(region.economy) : '—') + '</dd></div>' +
+        (place.links && place.links.length ? '<div><dt>Liên hệ</dt><dd>' + place.links.map(function (l) {
+          return '• ' + Geo.esc(l);
+        }).join('<br>') + '</dd></div>' : '') +
         '</dl>' +
         '<div class="flex flex-wrap mt-4"><a class="btn btn--sm btn--secondary" href="student-layers.html?region=' + encodeURIComponent(place.regionId) + '">Xem lớp chuyên đề</a>' +
         '<button class="btn btn--sm" type="button" data-show-region="' + place.regionId + '">Chi tiết vùng</button></div>' +
