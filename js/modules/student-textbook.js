@@ -81,6 +81,10 @@
         '</div>' +
         '<h2 class="chapter-title" id="' + anchorOf(lesson) + '-title">' + Geo.esc(lesson.title) + '</h2>' +
         '<p class="chapter-summary">' + Geo.esc(lesson.summary) + '</p>' +
+        '<div class="chapter-actions chapter-actions--top mb-4">' +
+        '<a class="btn btn--primary btn--sm" href="student-map.html?region=' + encodeURIComponent(lesson.regionId) + '">Mở bản đồ vùng</a>' +
+        '<a class="btn btn--secondary btn--sm" href="student-layers.html?region=' + encodeURIComponent(lesson.regionId) + '">Lớp chuyên đề</a>' +
+        '</div>' +
         '<div class="prose">' + Geo.lessonHTML(lesson.content) + '</div>' +
         '<div class="chapter-actions">' +
         '<a class="btn btn--secondary btn--sm" href="student-map.html?region=' + encodeURIComponent(lesson.regionId) + '">Xem trên bản đồ</a>' +

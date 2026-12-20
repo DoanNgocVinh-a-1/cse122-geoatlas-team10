@@ -222,9 +222,9 @@
         else if (submission.file.name.endsWith('.zip') || submission.file.name.endsWith('.rar')) icon = '📦';
         var preview = '';
         if (submission.file.type.startsWith('image/')) {
-          preview = '<div class="mt-3"><img src="' + submission.file.data + '" alt="' + Geo.esc(submission.file.name) + '" style="max-width:400px;border:1px solid var(--border);border-radius:var(--radius-sm)"></div>';
+          preview = '<div class="submission-preview"><img src="' + submission.file.data + '" alt="' + Geo.esc(submission.file.name) + '"></div>';
         }
-        fileHTML = '<div class="alert alert--info mt-3"><div class="flex" style="gap:var(--sp-2);align-items:center"><span>' + icon + '</span><span class="grow"><strong>' + Geo.esc(submission.file.name) + '</strong> <span class="muted">(' + formatFileSize(submission.file.size) + ')</span></span>' +
+        fileHTML = '<div class="alert alert--info mt-3"><div class="flex"><span>' + icon + '</span><span class="grow"><strong>' + Geo.esc(submission.file.name) + '</strong> <span class="muted">(' + formatFileSize(submission.file.size) + ')</span></span>' +
           '<a class="btn btn--sm" href="' + submission.file.data + '" download="' + Geo.esc(submission.file.name) + '">Tải xuống</a></div>' + preview + '</div>';
       }
       var body = '<div class="mb-4"><h3>' + Geo.esc(student ? student.name : 'Học sinh') + '</h3>' +

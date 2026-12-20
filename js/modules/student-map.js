@@ -124,6 +124,35 @@
       return def ? def.fill : (id === 'r8' ? 'var(--map-sea-deep)' : 'var(--primary-soft)');
     }
 
+    function suggestLayersForRegion(region) {
+      var pairs = {
+        r1: { layers: ['Dân cư', 'Kinh tế'], why: 'Đồng bằng bằng phẳng và lao động dồi dào kéo theo mật độ dân số cao nhất cả nước và GRDP khá.' },
+        r2: { layers: ['Địa hình', 'Khí hậu'], why: 'Đồi núi cao hiểm trở làm nhiệt độ mùa đông xuống thấp, tạo thế mạnh thuỷ điện và cây ôn đới.' },
+        r3: { layers: ['Địa hình', 'Khí hậu'], why: 'Dãy Trường Sơn chạy sát biển chi phối chế độ mưa thu đông và sự phân bố dân cư ven dải đồng bằng hẹp.' },
+        r4: { layers: ['Khí hậu', 'Kinh tế'], why: 'Khí hậu khô nóng nhiều nắng gió thúc đẩy du lịch biển, điện gió – điện mặt trời và thuỷ sản.' },
+        r5: { layers: ['Địa hình', 'Khí hậu'], why: 'Cao nguyên bazan xếp tầng kết hợp hai mùa mưa – khô rõ rệt rất thuận lợi cho cà phê, hồ tiêu.' },
+        r6: { layers: ['Dân cư', 'Kinh tế'], why: 'Đô thị hóa nhanh và hạ tầng cảng biển biến vùng thành trung tâm công nghiệp – dịch vụ dẫn đầu đất liền.' },
+        r7: { layers: ['Địa hình', 'Dân cư'], why: 'Đồng bằng thấp chằng chịt sông kênh định hình phân bố dân cư dọc bờ sông và thế mạnh lúa gạo – thuỷ sản.' },
+        r8: { layers: ['Khí hậu', 'Kinh tế'], why: 'Khí hậu hải dương điều hòa và thềm lục địa rộng tạo điều kiện khai thác dầu khí, hải sản và du lịch đảo.' }
+      };
+      return pairs[region.id] || { layers: ['Khí hậu', 'Kinh tế'], why: 'Đối chiếu lớp tự nhiên với kinh tế để thấy mối liên hệ nhân – quả của vùng.' };
+    }
+
+    function buildAISummaryHTML(region) {
+      var tip = suggestLayersForRegion(region);
+      var density = densityText(region);
+      var densityClause = density.charAt(0) === '—'
+        ? 'vùng biển đảo rộng lớn nên mật độ dân số trên đất liền không phản ánh hết quy mô'
+        : 'vùng có mật độ dân số <strong>' + Geo.esc(density) + '</strong>';
+      return '<div class="ai-box mt-3" role="status">' +
+        '<div class="between mb-2"><strong class="ai-title">' + Geo.icon('sparkles', 16) + ' AI tóm tắt &amp; gợi ý học tập</strong><span class="badge badge--primary">Offline</span></div>' +
+        '<p class="small"><strong>Mối liên hệ nhân – quả:</strong> Nhờ đặc điểm <em>' + Geo.esc(region.terrain.toLowerCase()) + '</em> và khí hậu <em>' + Geo.esc(region.climate.toLowerCase()) + '</em>, ' + densityClause + ' và phát triển nổi bật <strong>' + Geo.esc(region.economy.toLowerCase()) + '</strong>' + (region.grdp ? ' (GRDP bình quân ước tính ' + Geo.num(region.grdp) + ' triệu đồng/người).' : '.') + '</p>' +
+        (region.challenges ? '<p class="small mt-2"><strong>Vấn đề trọng tâm cần lưu ý:</strong> ' + Geo.esc(region.challenges) + '.</p>' : '') +
+        '<p class="small mt-2"><strong>Gợi ý lớp bản đồ nên bật:</strong> <em>' + tip.layers.join(' + ') + '</em> — ' + Geo.esc(tip.why) + '</p>' +
+        '<p class="hint mt-2">Phân tích tự động (mô phỏng offline từ dữ liệu bài học SGK Địa lí 12).</p>' +
+        '</div>';
+    }
+
     function showRegionPanel(region) {
       markExplored(region.id);
       var regionPlaces = places.filter(function (p) { return p.regionId === region.id; });
@@ -144,6 +173,7 @@
         '<div><dt>Bài học</dt><dd>' + Geo.num(lessonCount) + ' bài đã xuất bản</dd></div>' +
         '</dl>' +
         '<p class="small muted mt-3">Số liệu làm tròn phục vụ học tập, tham khảo Niên giám thống kê và SGK Địa lí 12.</p>' +
+        '<div class="mt-3"><button class="btn btn--secondary btn--sm btn--block" type="button" data-ai-summary="' + region.id + '" aria-expanded="false">AI tóm tắt &amp; gợi ý lớp bản đồ</button><div id="ai-summary-slot"></div></div>' +
         (regionPlaces.length ? '<hr><p class="small muted mb-2">Địa danh trong vùng</p><div class="demo-list">' +
           regionPlaces.map(function (p) {
             return '<button class="demo-item" type="button" data-place-id="' + p.id + '"><span><span class="strong">' + Geo.esc(p.name) + '</span><br><span class="muted">' + Geo.esc(p.type) + '</span></span><span class="small muted">›</span></button>';
@@ -286,6 +316,23 @@
     canvas.addEventListener('pointerleave', function () { tooltip.classList.remove('is-visible'); });
 
     panel.addEventListener('click', function (e) {
+      var aiBtn = e.target.closest('[data-ai-summary]');
+      if (aiBtn) {
+        var aiRegion = findRegion(aiBtn.getAttribute('data-ai-summary'));
+        var slot = Geo.qs('#ai-summary-slot', panel);
+        if (!aiRegion || !slot) return;
+        var expanded = aiBtn.getAttribute('aria-expanded') === 'true';
+        if (expanded) {
+          slot.innerHTML = '';
+          aiBtn.setAttribute('aria-expanded', 'false');
+          aiBtn.textContent = 'AI tóm tắt & gợi ý lớp bản đồ';
+        } else {
+          slot.innerHTML = buildAISummaryHTML(aiRegion);
+          aiBtn.setAttribute('aria-expanded', 'true');
+          aiBtn.textContent = 'Ẩn phân tích AI';
+        }
+        return;
+      }
       var placeBtn = e.target.closest('[data-place-id]');
       if (placeBtn) {
         var place = findPlace(placeBtn.getAttribute('data-place-id'));

@@ -88,7 +88,7 @@
 
       if (s && s.status === 'graded') {
         body = '<div class="alert alert--success">Bài đã được chấm' + (s.submittedAt ? ' · nộp lúc ' + Geo.dateTime(s.submittedAt) : '') + '.</div>' +
-          '<div class="flex mt-4" style="gap:var(--sp-4);flex-wrap:wrap;align-items:center">' +
+          '<div class="flex flex--lg flex-wrap mt-4">' +
           '<div class="score-box"><span class="score-value">' + Geo.num(s.score, 1) + '</span><span class="muted">/ 10 điểm</span></div>' +
           '<div><div class="small muted">Nhận xét của giáo viên</div><p class="mt-1">' + Geo.esc(s.feedback || 'Chưa có nhận xét.') + '</p></div></div>' +
           '<h3 class="mt-5">Bài làm đã nộp</h3>' +
@@ -109,7 +109,11 @@
           '<textarea class="textarea" id="submission-content" rows="7" placeholder="Trình bày bài làm của bạn...">' + (s ? Geo.esc(s.content) : '') + '</textarea>' +
           '<span class="hint">Tối thiểu 20 ký tự (nếu không đính kèm tệp).</span></div>' +
           '<div class="field mt-4"><label for="submission-file">Đính kèm tệp (tuỳ chọn)</label>' +
-          '<input class="input" id="submission-file" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.rar">' +
+          '<div class="file-picker">' +
+          '<input class="sr-only" id="submission-file" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.rar">' +
+          '<label class="btn btn--sm" for="submission-file">Chọn tệp</label>' +
+          '<span class="file-picker-name muted" id="file-picker-name">Chưa chọn tệp nào</span>' +
+          '</div>' +
           '<span class="hint">PDF, Word, ảnh, ZIP. Tối đa 2 MB.</span>' +
           '<div id="file-info" class="mt-2"></div></div>' +
           '<div class="between mt-4"><span class="small muted">Điểm tối đa 10</span>' +
@@ -201,6 +205,8 @@
 
     function showFileInfo(file) {
       var infoEl = Geo.qs('#file-info', panelEl);
+      var nameEl = Geo.qs('#file-picker-name', panelEl);
+      if (nameEl) nameEl.textContent = file ? file.name : 'Chưa chọn tệp nào';
       if (!infoEl) return;
       if (!file) {
         infoEl.innerHTML = '';
@@ -210,7 +216,7 @@
       if (file.type.startsWith('image/')) icon = '🖼️';
       else if (file.name.endsWith('.pdf')) icon = '📕';
       else if (file.name.endsWith('.zip') || file.name.endsWith('.rar')) icon = '📦';
-      infoEl.innerHTML = '<div class="flex" style="gap:var(--sp-2);align-items:center">' +
+      infoEl.innerHTML = '<div class="flex">' +
         '<span>' + icon + '</span>' +
         '<span class="grow"><strong>' + Geo.esc(file.name) + '</strong> <span class="muted">(' + formatFileSize(file.size) + ')</span></span>' +
         '<button class="btn btn--sm" type="button" id="remove-file">✕</button></div>';

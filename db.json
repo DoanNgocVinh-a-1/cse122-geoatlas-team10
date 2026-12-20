@@ -400,6 +400,66 @@
                 "Cảng và sân bay quốc tế nối các trung tâm lớn",
                 "Nằm trong vùng biển Kiên Giang giàu hải sản"
             ]
+        },
+        {
+            "id": "p13",
+            "regionId": "r6",
+            "name": "TP. Hồ Chí Minh",
+            "x": 280,
+            "y": 562,
+            "type": "Thành phố",
+            "desc": "Đô thị lớn nhất cả nước, đầu tàu kinh tế – tài chính – dịch vụ phía Nam.",
+            "role": "Trung tâm kinh tế, tài chính, thương mại và khoa học lớn nhất phía Nam",
+            "links": [
+                "Đầu mối giao thông lớn: sân bay Tân Sơn Nhất, cảng Cát Lái, quốc lộ 1A và 22",
+                "Hạt nhân của Vùng kinh tế trọng điểm phía Nam, kết nối chặt với Bình Dương – Đồng Nai",
+                "Cửa ngõ tiêu thụ và xuất khẩu nông sản cho Đồng bằng sông Cửu Long và Tây Nguyên"
+            ]
+        },
+        {
+            "id": "p14",
+            "regionId": "r6",
+            "name": "Vũng Tàu",
+            "x": 300,
+            "y": 583,
+            "type": "Cảng biển",
+            "desc": "Trung tâm dầu khí, cảng nước sâu và du lịch biển của Đông Nam Bộ.",
+            "role": "Trung tâm khai thác dầu khí, cảng biển nước sâu và du lịch biển",
+            "links": [
+                "Gắn với cụm cảng nước sâu Cái Mép – Thị Vải nối tuyến hàng hải quốc tế",
+                "Hậu phương dịch vụ cho ngành dầu khí ngoài khơi thềm lục địa phía Nam",
+                "Kết nối nhanh với TP. Hồ Chí Minh qua cao tốc Biên Hòa – Vũng Tàu"
+            ]
+        },
+        {
+            "id": "p15",
+            "regionId": "r8",
+            "name": "QĐ. Hoàng Sa",
+            "x": 497,
+            "y": 334,
+            "type": "Quần đảo",
+            "desc": "Quần đảo thuộc thành phố Đà Nẵng, vị trí chiến lược trên Biển Đông.",
+            "role": "Huyện đảo tiền tiêu thuộc thành phố Đà Nẵng, gắn với chủ quyền và ngư trường miền Trung",
+            "links": [
+                "Nằm trên tuyến hàng hải quốc tế qua giữa Biển Đông",
+                "Liên hệ chặt với ngư trường và cảng cá miền Trung (Đà Nẵng, Quảng Ngãi)",
+                "Có ý nghĩa quan trọng về khí tượng, cứu hộ biển và an ninh quốc phòng"
+            ]
+        },
+        {
+            "id": "p16",
+            "regionId": "r8",
+            "name": "QĐ. Trường Sa",
+            "x": 520,
+            "y": 560,
+            "type": "Quần đảo",
+            "desc": "Quần đảo thuộc tỉnh Khánh Hòa, giàu tiềm năng hải sản và vị trí hàng hải trọng yếu.",
+            "role": "Huyện đảo thuộc tỉnh Khánh Hòa, cửa ngõ bảo vệ chủ quyền vùng biển phía Nam",
+            "links": [
+                "Gắn với ngư trường lớn phía Nam và hoạt động khai thác hải sản xa bờ",
+                "Kết nối hậu phương đất liền qua cảng Cam Ranh và thành phố Nha Trang",
+                "Nằm trên trục giao thông biển nối Thái Bình Dương với Ấn Độ Dương"
+            ]
         }
     ],
     "mapLayers": [
