@@ -16,6 +16,11 @@
     function assignmentOf(id) { return assignments.filter(function (a) { return a.id === id; })[0]; }
     function classSize(klass) { return users.filter(function (u) { return u.role === 'student' && u.klass === klass && u.status !== 'archived'; }).length; }
     function submittedCount(assignmentId) { return submissions.filter(function (s) { return s.assignmentId === assignmentId; }).length; }
+    function formatFileSize(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+    }
 
     function fillAssignmentFilter() {
       var sel = Geo.qs('#sub-assignment');
@@ -79,9 +84,10 @@
           if (action === 'edit') openAssignmentForm(row);
           if (action === 'toggle') toggleAssignment(row);
           if (action === 'submissions') {
-            Geo.qs('#sub-assignment').value = row.id;
+            var sel = Geo.qs('#sub-assignment');
+            sel.value = row.id;
+            sel.dispatchEvent(new Event('change', { bubbles: true }));
             Geo.qs('#sub-status').value = '';
-            submissionTable.reload();
             Geo.qs('#submissions-title').scrollIntoView({ block: 'start' });
           }
         }
@@ -208,10 +214,24 @@
       var student = userOf(submission.studentId);
       var assignment = assignmentOf(submission.assignmentId);
       var graded = submission.status === 'graded';
+      var fileHTML = '';
+      if (submission.file) {
+        var icon = '📄';
+        if (submission.file.type.startsWith('image/')) icon = '🖼️';
+        else if (submission.file.name.endsWith('.pdf')) icon = '📕';
+        else if (submission.file.name.endsWith('.zip') || submission.file.name.endsWith('.rar')) icon = '📦';
+        var preview = '';
+        if (submission.file.type.startsWith('image/')) {
+          preview = '<div class="submission-preview"><img src="' + submission.file.data + '" alt="' + Geo.esc(submission.file.name) + '"></div>';
+        }
+        fileHTML = '<div class="alert alert--info mt-3"><div class="flex"><span>' + icon + '</span><span class="grow"><strong>' + Geo.esc(submission.file.name) + '</strong> <span class="muted">(' + formatFileSize(submission.file.size) + ')</span></span>' +
+          '<a class="btn btn--sm" href="' + submission.file.data + '" download="' + Geo.esc(submission.file.name) + '">Tải xuống</a></div>' + preview + '</div>';
+      }
       var body = '<div class="mb-4"><h3>' + Geo.esc(student ? student.name : 'Học sinh') + '</h3>' +
         '<p class="small muted">' + Geo.esc(assignment ? assignment.title : 'Bài tập') + ' · nộp ' + Geo.dateTime(submission.submittedAt) +
         (submission.status === 'late' ? ' · <span class="badge badge--warning">Nộp muộn</span>' : '') + '</p></div>' +
-        '<div class="submission-content mb-4">' + Geo.esc(submission.content) + '</div>' +
+        (submission.content ? '<div class="submission-content mb-4">' + Geo.esc(submission.content) + '</div>' : '') +
+        fileHTML +
         '<form id="grade-form" novalidate><div class="form-grid">' +
         '<div class="field"><label for="gf-score">Điểm (0–10)</label><input class="input" id="gf-score" type="number" min="0" max="10" step="0.5" value="' + (submission.score === null || submission.score === undefined ? '' : submission.score) + '"></div>' +
         '<div class="field field--full"><label for="gf-feedback">Nhận xét</label><textarea class="textarea" id="gf-feedback" rows="4" placeholder="Góp ý cho học sinh...">' + Geo.esc(submission.feedback || '') + '</textarea></div>' +

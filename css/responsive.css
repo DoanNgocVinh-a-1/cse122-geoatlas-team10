@@ -19,6 +19,8 @@
   .lesson-layout { grid-template-columns: 1fr; }
   .textbook-layout { grid-template-columns: 1fr; }
   .map-layout { grid-template-columns: 1fr; }
+  .grid-12 { grid-template-columns: minmax(0, 1fr); }
+  .col-3, .col-4, .col-5, .col-6, .col-7, .col-8, .col-12 { grid-column: auto; }
 }
 
 @media (max-width: 767px) {

@@ -137,7 +137,9 @@
     'Hà Nội': [-8, 3.5, 'end'], 'Hải Phòng': [0, -8, 'middle'], 'Vịnh Hạ Long': [8, 3.5, 'start'],
     'Sa Pa': [-8, 3.5, 'end'], 'Đồng Văn': [0, -7, 'middle'], 'Huế': [8, 3.5, 'start'],
     'Nha Trang': [8, 3.5, 'start'], 'Phan Thiết': [8, 3.5, 'start'], 'Đà Lạt': [8, 3.5, 'start'],
-    'Buôn Ma Thuột': [-8, 3.5, 'end'], 'Cà Mau': [0, 15, 'middle'], 'Phú Quốc': [0, 15, 'middle']
+    'Buôn Ma Thuột': [-8, 3.5, 'end'], 'Cà Mau': [0, 15, 'middle'], 'Phú Quốc': [0, 15, 'middle'],
+    'TP. Hồ Chí Minh': [-8, 3.5, 'end'], 'Vũng Tàu': [8, 4, 'start'],
+    'QĐ. Hoàng Sa': [0, -10, 'middle'], 'QĐ. Trường Sa': [0, -10, 'middle']
   };
 
   function provincePaths(region, withTitle) {
@@ -212,7 +214,7 @@
         }
       });
     }
-    var svg = '<svg class="map-svg' + (neutral ? ' map-svg--neutral' : '') + '" viewBox="0 0 640 720" role="img" aria-label="Bản đồ Việt Nam với 7 vùng địa lý, biển đảo và các địa danh chính">';
+    var svg = '<svg class="map-svg' + (neutral ? ' map-svg--neutral' : '') + '" viewBox="0 0 640 720" role="img" aria-label="Bản đồ Việt Nam với 7 vùng KT-XH, biển đảo và các địa danh chính">';
     svg += '<defs><clipPath id="' + uid + '-clip"><path d="' + COUNTRY + '"></path></clipPath>' +
       '<filter id="' + uid + '-shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.4" flood-color="#173A46" flood-opacity="0.28"></feDropShadow></filter>' +
       patternDefs + '</defs>';
@@ -318,7 +320,7 @@
       svg += '<g class="map-cartouche" transform="translate(430 14)" aria-hidden="true">' +
         '<rect width="188" height="56" rx="6"></rect>' +
         '<text class="cartouche-title" x="12" y="24">Việt Nam</text>' +
-        '<text class="cartouche-sub" x="12" y="39">Bản đồ 7 vùng địa lý</text>' +
+        '<text class="cartouche-sub" x="12" y="39">7 vùng KT-XH &amp; biển đảo</text>' +
         '<path class="cartouche-rule" d="M12 47 H48"></path></g>';
     }
 
